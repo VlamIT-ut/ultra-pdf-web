@@ -3,12 +3,12 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
-  // Language: ?lang=en, else the visitor's saved choice, else Vietnamese
+  // Language: ?lang=vi or ?lang=en, else the visitor's saved choice, else English
   const store = { get(k) { try { return localStorage.getItem(k) } catch { return null } }, set(k, v) { try { localStorage.setItem(k, v) } catch {} } };
   const q = new URLSearchParams(location.search).get('lang');
-  let lang = q || store.get('ultrapdf.site.lang') || 'vi';
+  let lang = q || store.get('ultrapdf.site.lang') || 'en';
   const setLang = l => {
-    lang = l === 'en' ? 'en' : 'vi';
+    lang = l === 'vi' ? 'vi' : 'en';
     root.dataset.lang = lang;
     root.lang = lang;
     $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === lang)));
@@ -48,6 +48,40 @@
     }); });
     go.addEventListener('click', () => setTimeout(() => dlg.close(), 100));
     dlg.addEventListener('click', e => { const r = dlg.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close(); });
+  }
+
+  // Demo player: tabs, auto-advance on the progress bar, play only when visible
+  const demo = $('.demo');
+  if (demo) {
+    const tabs = $$('.dtabs button', demo), scenes = $$('.scene', demo), pb = $('.dplay', demo);
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let idx = 0, userPaused = false, visible = false;
+    const show = i => {
+      idx = (i + tabs.length) % tabs.length;
+      const key = tabs[idx].dataset.s;
+      tabs.forEach((t, k) => t.setAttribute('aria-selected', String(k === idx)));
+      scenes.forEach(s => s.classList.remove('on', 'play'));
+      const sc = scenes.find(s => s.dataset.s === key);
+      demo.classList.remove('run'); void demo.offsetWidth;
+      sc.classList.add('on'); void sc.offsetWidth; sc.classList.add('play');
+      if (!reduce) demo.classList.add('run');
+    };
+    const sync = () => {
+      const p = userPaused || !visible;
+      demo.classList.toggle('paused', p);
+      if (pb) $('use', pb).setAttribute('href', userPaused ? '#i-play' : '#i-pause');
+    };
+    tabs.forEach((t, k) => t.addEventListener('click', () => { show(k); t.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }));
+    tabs.forEach(t => $('i', t).addEventListener('animationend', () => show(idx + 1)));
+    if (pb) pb.addEventListener('click', () => { userPaused = !userPaused; sync(); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(es => es.forEach(e => {
+        const was = visible; visible = e.isIntersecting;
+        if (visible && !was && !demo.dataset.seen) { demo.dataset.seen = '1'; show(0); }
+        sync();
+      }), { threshold: .35 }).observe(demo);
+    } else { visible = true; }
+    show(0); sync();
   }
 
   // Header shadow, mobile menu, reveal

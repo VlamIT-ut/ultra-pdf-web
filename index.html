@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ultra PDF – Sửa PDF dễ như sửa văn bản</title>
+<title>Ultra PDF – Edit PDFs as easily as a document</title>
 <meta name="t-vi" content="Ultra PDF – Sửa PDF dễ như sửa văn bản">
 <meta name="t-en" content="Ultra PDF – Edit PDFs as easily as a document">
-<meta name="description" content="Ultra PDF: xem, sửa, ký số, OCR tiếng Việt và chuyển đổi PDF cho Windows. Xử lý ngay trên máy, không cần tài khoản. Phần mềm của Nguyễn Hữu Văn Lâm.">
+<meta name="description" content="Ultra PDF 1.0 beta: view, edit, sign, redact, OCR and convert PDFs on Windows, and read Vietnamese e-invoices. Everything runs on your own computer, no account needed. Software by Nguyễn Hữu Văn Lâm.">
 <meta name="author" content="Nguyễn Hữu Văn Lâm">
 <meta name="theme-color" content="#3647a8">
 <link rel="canonical" href="https://www.vanlam.site/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.vanlam.site/">
-<meta property="og:title" content="Ultra PDF – Sửa PDF dễ như sửa văn bản.">
-<meta property="og:description" content="Xem, sửa, ký số, OCR và chuyển đổi PDF cho Windows. Xử lý ngay trên máy, không cần tài khoản.">
+<meta property="og:title" content="Ultra PDF – Edit PDFs as easily as a document.">
+<meta property="og:description" content="View, edit, sign, redact, OCR and convert PDFs on Windows. Everything runs on your own computer, no account needed.">
 <meta property="og:image" content="https://www.vanlam.site/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -53,6 +53,28 @@
   <symbol id="i-hl" viewBox="0 0 24 24"><path d="M9 15l-3 3h5M9 15l7-11 4 3-7 11z"/></symbol>
   <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 8"/></symbol>
   <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 2 2-7 7zM18 13l-1.5-7.5L3 2l3.5 13.5L14 17zM3 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v6H7z"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 000 10h3"/></symbol>
+  <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M5 3l14 7-6 2-2 6z"/></symbol>
+  <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M9 4h6M9 20h6M12 4v16"/><rect x="3" y="8" width="18" height="8" rx="1.5" stroke-dasharray="2 2"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v10l-6 6H5z"/><path d="M13 20v-6h6"/></symbol>
+  <symbol id="i-callout" viewBox="0 0 24 24"><rect x="9" y="3" width="12" height="9" rx="1.5"/><path d="M9 10L3 19"/><path d="M12 7h6"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 16L16 3l5 5L8 21z"/><path d="M7 12l2 2M10 9l2 2M13 6l2 2"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 3l2.4 1.7 2.9-.1.9 2.8 2.4 1.7-.9 2.8.9 2.8-2.4 1.7-.9 2.8-2.9-.1L12 21l-2.4-1.7-2.9.1-.9-2.8-2.4-1.7.9-2.8-.9-2.8 2.4-1.7.9-2.8 2.9.1z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-files" viewBox="0 0 24 24"><path d="M8 3h8l4 4v11H8z"/><path d="M5 7v14h11"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5h6a3 3 0 013 3v12a2 2 0 00-2-2H3zM21 5h-6a3 3 0 00-3 3v12a2 2 0 012-2h7z"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-4-4M20 16H6l4 4"/></symbol>
+  <symbol id="i-redact" viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 011-1h2M17 4h2a1 1 0 011 1v2M20 17v2a1 1 0 01-1 1h-2M7 20H5a1 1 0 01-1-1v-2M10 4h4M10 20h4M4 10v4M20 10v4"/><rect x="8" y="10" width="8" height="4" fill="currentColor"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 3h14v18l-2.5-1.5L14 21l-2-1.5L10 21l-2.5-1.5L5 21z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 013 0V11M11 10V4.5a1.5 1.5 0 013 0V11M14 10.5V6a1.5 1.5 0 013 0v7c0 4-2.5 7-6 7-2.5 0-4-1.2-5.5-3.5L3.8 13a1.5 1.5 0 012.5-1.6L8 13.5"/></symbol>
   <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 010 10h-3"/></symbol>
 </svg>
 
@@ -65,13 +87,14 @@
     <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#i-menu"/></svg></button>
     <nav id="menu">
       <a href="#features"><span class="vi">Tính năng</span><span class="en">Features</span></a>
+      <a href="#demo"><span class="vi">Xem demo</span><span class="en">Demo</span></a>
       <a href="#privacy"><span class="vi">Riêng tư</span><span class="en">Privacy</span></a>
       <a href="#download"><span class="vi">Tải về</span><span class="en">Download</span></a>
       <a href="#faq"><span class="vi">Hỏi đáp</span><span class="en">FAQ</span></a>
       <a href="#author"><span class="vi">Tác giả</span><span class="en">Author</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
-      <button data-l="vi" aria-pressed="true">VI</button><button data-l="en" aria-pressed="false">EN</button>
+      <button data-l="en" aria-pressed="true">EN</button><button data-l="vi" aria-pressed="false">VI</button>
     </div>
     <a class="btn light small" href="#download"><svg class="i"><use href="#i-download"/></svg><span class="vi">Tải về</span><span class="en">Download</span></a>
   </div>
@@ -81,32 +104,38 @@
 <section class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <span class="chip"><b>Ultra PDF <span data-ver>0.7.1</span></b><span class="vi">cho Windows 10/11</span><span class="en">for Windows 10/11</span></span>
+      <span class="chip"><b>Ultra PDF 1.0 beta</b><span class="vi">cho Windows 10/11</span><span class="en">for Windows 10/11</span></span>
       <h1><span class="vi">Sửa PDF dễ như<br>sửa văn bản.</span><span class="en">Edit PDFs as easily<br>as a document.</span></h1>
-      <p class="lead vi">Xem, sửa chữ, bình luận, ký số, OCR tiếng Việt và chuyển đổi sang Word, Excel, PowerPoint trong một ứng dụng gọn nhẹ. Tài liệu được xử lý ngay trên máy, không cần tài khoản.</p>
-      <p class="lead en">View, edit text, comment, digitally sign, run Vietnamese OCR and convert to Word, Excel and PowerPoint in one lightweight app. Your files are processed on your own PC, with no account required.</p>
+      <p class="lead vi">Xem, sửa chữ, bình luận, điền và ký, ký số, OCR tiếng Việt và chuyển đổi sang Word, Excel, PowerPoint trong một ứng dụng gọn nhẹ. Tài liệu được xử lý ngay trên máy, không cần tài khoản.</p>
+      <p class="lead en">View, edit text, comment, fill and sign, digitally sign, run Vietnamese OCR and convert to Word, Excel and PowerPoint in one lightweight app. Your files are processed on your own PC, with no account required.</p>
       <div class="ctas">
-        <a class="btn light" data-setup href="downloads/UltraPDF-Setup-0.7.1.exe"><svg class="i"><use href="#i-download"/></svg><span class="vi">Tải bộ cài</span><span class="en">Download installer</span></a>
-        <a class="btn ghost" href="#features"><span class="vi">Xem tính năng</span><span class="en">See features</span></a>
+        <a class="btn light" data-setup href="downloads/UltraPDF-Setup-1.0.0-beta.2.exe"><svg class="i"><use href="#i-download"/></svg><span class="vi">Tải bộ cài</span><span class="en">Download installer</span></a>
+        <a class="btn ghost" href="#demo"><svg class="i"><use href="#i-play"/></svg><span class="vi">Xem demo</span><span class="en">Watch the demo</span></a>
       </div>
-      <p class="meta"><span class="vi">Bản <span data-ver>0.7.1</span> · <span data-size>13,9 MB</span> · Windows 10/11 64-bit · Giao diện tiếng Việt và tiếng Anh</span><span class="en">Version <span data-ver>0.7.1</span> · <span data-size>13.9 MB</span> · Windows 10/11 64-bit · English and Vietnamese interface</span></p>
+      <p class="meta"><span class="vi">Bản <span data-ver>1.0.0-beta.2</span> · <span data-size>13,9 MB</span> · Windows 10/11 64-bit · Giao diện tiếng Anh và tiếng Việt</span><span class="en">Version <span data-ver>1.0.0-beta.2</span> · <span data-size>13.9 MB</span> · Windows 10/11 64-bit · English and Vietnamese interface</span></p>
     </div>
 
     <div class="shot">
-      <div class="app" role="img" aria-label="Minh họa cửa sổ Ultra PDF đang sửa một hợp đồng / Illustration of the Ultra PDF window editing a contract">
-        <div class="tb"><img src="assets/favicon.png" alt="">Hop-dong-dich-vu.pdf – Ultra PDF<span class="dots"><span>–</span><span>▢</span><span>✕</span></span></div>
-        <div class="mb vi"><span>Tệp</span><span>Sửa</span><span>Bình luận</span><span>Tài liệu</span><span>Xem</span><span>Công cụ</span><span>Trợ giúp</span></div>
-        <div class="mb en"><span>File</span><span>Edit</span><span>Comment</span><span>Document</span><span>View</span><span>Tools</span><span>Help</span></div>
+      <div class="app" role="img" aria-label="Illustration of the Ultra PDF window with a signed contract open / Minh họa cửa sổ Ultra PDF đang mở một hợp đồng đã ký số">
+        <div class="tb"><img src="assets/favicon.png" alt=""><span class="en">Service-agreement.pdf – Ultra PDF</span><span class="vi">Hop-dong-dich-vu.pdf – Ultra PDF</span><span class="dots"><span>–</span><span>▢</span><span>✕</span></span></div>
+        <div class="mb en"><span>File</span><span>Edit</span><span>Comment</span><span>Document</span><span>Protect</span><span>View</span><span>Tools</span><span>Help</span></div>
+        <div class="mb vi"><span>Tệp</span><span>Sửa</span><span>Bình luận</span><span>Tài liệu</span><span>Bảo vệ</span><span>Xem</span><span>Công cụ</span><span>Trợ giúp</span></div>
+        <div class="tabs"><span class="home"><svg class="i"><use href="#i-home"/></svg><b class="en">Home</b><b class="vi">Trang chủ</b></span><span class="on"><b class="en">Service-agreement.pdf</b><b class="vi">Hop-dong-dich-vu.pdf</b></span><span class="t2"><b class="en">Q4-quote.pdf</b><b class="vi">Bao-gia-Q4.pdf</b></span><span class="add"><svg class="i"><use href="#i-folder"/></svg></span></div>
         <div class="tools">
-          <i><svg class="i"><use href="#i-undo"/></svg></i><span class="sep"></span>
-          <i class="on"><svg class="i"><use href="#i-text"/></svg></i><i><svg class="i"><use href="#i-edit"/></svg></i><i><svg class="i"><use href="#i-hl"/></svg></i><i><svg class="i"><use href="#i-image"/></svg></i><i><svg class="i"><use href="#i-chat"/></svg></i><span class="sep"></span><i><svg class="i"><use href="#i-sign"/></svg></i><i><svg class="i"><use href="#i-scan"/></svg></i>
+          <i><svg class="i"><use href="#i-save"/></svg></i><i><svg class="i"><use href="#i-print"/></svg></i><span class="sep"></span><i><svg class="i"><use href="#i-undo"/></svg></i><i><svg class="i"><use href="#i-redo"/></svg></i><span class="sep"></span><i><svg class="i"><use href="#i-pointer"/></svg></i><i class="on"><svg class="i"><use href="#i-cursor"/></svg></i><i><svg class="i"><use href="#i-text"/></svg></i><i><svg class="i"><use href="#i-hand"/></svg></i><span class="sep"></span><i><svg class="i"><use href="#i-note"/></svg></i><i><svg class="i"><use href="#i-hl"/></svg></i><i><svg class="i"><use href="#i-callout"/></svg></i><span class="sep"></span><i class="g8"><svg class="i"><use href="#i-pen"/></svg></i><i class="g8"><svg class="i"><use href="#i-ruler"/></svg></i><i class="g8"><svg class="i"><use href="#i-camera"/></svg></i><span class="sep g8"></span><i class="g8"><svg class="i"><use href="#i-eraser"/></svg></i><i class="g8"><svg class="i"><use href="#i-redact"/></svg></i><span class="sep g8"></span><i><svg class="i"><use href="#i-image"/></svg></i><i><svg class="i"><use href="#i-sign"/></svg></i><span class="sep hide-s"></span><i class="hide-s"><svg class="i"><use href="#i-search"/></svg></i>
+          <span class="grow"></span><span class="zoom">100%</span><span class="pg">1 / 3</span>
         </div>
-        <div class="tabs"><span class="on">Hop-dong-dich-vu.pdf</span><span>Bao-gia-Q4.pdf</span><span>Scan-hoa-don.pdf</span></div>
+        <div class="sigbar"><svg class="i"><use href="#i-badge"/></svg><span class="en">Signed, and all signatures are valid.</span><span class="vi">Đã ký, mọi chữ ký đều hợp lệ.</span><u class="en">Signature panel</u><u class="vi">Xem chữ ký</u></div>
         <div class="body">
           <div class="side">
-            <div class="thumb on"><i></i><i></i><i></i><i></i><i></i></div>
-            <div class="thumb"><i></i><i></i><i></i><i></i></div>
-            <div class="thumb"><i></i><i></i><i></i></div>
+            <div class="stabs"><i><svg class="i"><use href="#i-files"/></svg></i><i><svg class="i"><use href="#i-bookmark"/></svg></i><i><svg class="i"><use href="#i-chat"/></svg></i><i class="on"><svg class="i"><use href="#i-badge"/></svg><em>1</em></i></div>
+            <div class="shead"><span class="en">Signatures</span><span class="vi">Chữ ký số</span></div>
+            <div class="sitem">
+              <div class="sh"><svg class="i"><use href="#i-check"/></svg><b>Nguyen Van A</b></div>
+              <div class="st"><span class="en">Signed by Nguyen Van A. The signature is valid.</span><span class="vi">Ký bởi Nguyen Van A. Chữ ký hợp lệ.</span></div>
+              <div class="sm"><span class="en">Signed at</span><span class="vi">Ký lúc</span> 2026-12-15 09:30 (TSA)</div>
+              <div class="sm"><span class="en">Reason: Approval</span><span class="vi">Lý do: Phê duyệt</span></div>
+            </div>
           </div>
           <div class="main">
             <div class="page">
@@ -116,9 +145,9 @@
               <span class="l" style="width:96%"></span><span class="l" style="width:88%"></span>
               <p class="t vi">Điều 2. Giá trị hợp đồng được thanh toán <span class="hl">theo từng quý</span>.</p>
               <p class="t en">Article 2. The contract value is paid <span class="hl">every quarter</span>.</p>
-              <span class="l" style="width:92%"></span><span class="l" style="width:70%"></span><span class="l" style="width:84%"></span>
-              <div class="sig"><svg class="i"><use href="#i-shield"/></svg><span><b class="vi">Đã ký số</b><b class="en">Digitally signed</b><span class="vi">Chữ ký hợp lệ · PAdES</span><span class="en">Signature valid · PAdES</span></span></div>
-              <div class="note"><b class="vi">Ghi chú</b><b class="en">Note</b><span class="vi">Kiểm tra lại thời hạn trước khi gửi.</span><span class="en">Check the term before sending.</span></div>
+              <span class="l" style="width:92%"></span><span class="l" style="width:70%"></span>
+              <div class="sigbox"><span class="scr">Nguyen Van A</span><span class="en">Digitally signed by Nguyen Van A<br>Date: 2026.12.15 09:30</span><span class="vi">Ký số bởi Nguyen Van A<br>Ngày: 2026.12.15 09:30</span></div>
+              <div class="co"><span class="en">Confirm the payment schedule.</span><span class="vi">Xác nhận lịch thanh toán.</span></div>
             </div>
           </div>
         </div>
@@ -137,121 +166,196 @@
   </ul>
 </div>
 
-<section class="band" id="features">
+<section class="band" id="demo">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker vi">Xem trực tiếp</span><span class="kicker en">See it in action</span>
+      <h2 class="vi">Những việc hay làm, chỉ vài cú bấm</h2>
+      <h2 class="en">Everyday PDF jobs in a few clicks</h2>
+      <p class="vi">Mỗi đoạn dưới đây dựng lại đúng thao tác trong Ultra PDF 1.0 beta: cùng menu, cùng nút, cùng dòng chữ bạn sẽ thấy trên máy.</p>
+      <p class="en">Each clip below replays a real Ultra PDF 1.0 beta workflow, with the same menus, buttons and wording you will see on your PC.</p>
+    </div>
+    <div class="demo rv">
+      <div class="dtabs" role="tablist">
+        <button role="tab" data-s="redact" aria-selected="true"><svg class="i"><use href="#i-redact"/></svg><span class="en">Redact by pattern</span><span class="vi">Che theo mẫu</span><i></i></button>
+        <button role="tab" data-s="sign" aria-selected="false"><svg class="i"><use href="#i-sign"/></svg><span class="en">Digital signature</span><span class="vi">Ký số</span><i></i></button>
+        <button role="tab" data-s="fill" aria-selected="false"><svg class="i"><use href="#i-pen"/></svg><span class="en">Fill &amp; Sign</span><span class="vi">Điền và ký</span><i></i></button>
+        <button role="tab" data-s="copy" aria-selected="false"><svg class="i"><use href="#i-text"/></svg><span class="en">Copy old fonts</span><span class="vi">Chép chữ TCVN3</span><i></i></button>
+        <button role="tab" data-s="invoice" aria-selected="false"><svg class="i"><use href="#i-receipt"/></svg><span class="en">E-invoice XML</span><span class="vi">Hóa đơn XML</span><i></i></button>
+      </div>
+      <div class="stage" aria-live="off">
+        <div class="win">
+          <div class="wtb"><img src="assets/favicon.png" alt=""><span>Ultra PDF</span><span class="dots"><span>–</span><span>▢</span><span>✕</span></span></div>
+          <div class="mb en"><span>File</span><span>Edit</span><span>Comment</span><span>Document</span><span>Protect</span><span>View</span><span>Tools</span><span>Help</span></div>
+          <div class="mb vi"><span>Tệp</span><span>Sửa</span><span>Bình luận</span><span>Tài liệu</span><span>Bảo vệ</span><span>Xem</span><span>Công cụ</span><span>Trợ giúp</span></div>
+
+          <!-- 1. Che theo mẫu -->
+          <div class="scene s-redact on play" data-s="redact">
+            <div class="bar"><svg class="i"><use href="#i-redact"/></svg><span class="en">Mark areas to remove. They are removed for good when you save.</span><span class="vi">Đánh dấu vùng cần xóa. Vùng đó bị xóa hẳn khi lưu.</span>
+              <span class="opts"><span class="kw en">Word or phrase</span><span class="kw vi">Từ hoặc cụm từ</span> <b>☑</b><span class="en">ID card number</span><span class="vi">Số CCCD</span> <b>☑</b><span class="en">Phone number</span><span class="vi">Số điện thoại</span> <b>☑</b>Email <b>☑</b><span class="en">Tax code</span><span class="vi">Mã số thuế</span></span>
+              <u class="btnx k-mark"><span class="en">Mark all</span><span class="vi">Đánh dấu tất cả</span></u></div>
+            <div class="paper">
+              <h5 class="en">EMPLOYEE RECORD</h5><h5 class="vi">PHIẾU THÔNG TIN NHÂN VIÊN</h5>
+              <p><span class="en">Full name:</span><span class="vi">Họ tên:</span> Nguyen Van A</p>
+              <p><span class="en">ID card:</span><span class="vi">Số CCCD:</span> <span class="m m1">079 203 001 234</span></p>
+              <p><span class="en">Phone:</span><span class="vi">Điện thoại:</span> <span class="m m2">0901 234 567</span></p>
+              <p>Email: <span class="m m3">a.nguyen@example.com</span></p>
+              <p><span class="en">Tax code:</span><span class="vi">Mã số thuế:</span> <span class="m m4">0312345678</span></p>
+              <span class="l" style="width:92%"></span><span class="l" style="width:80%"></span><span class="l" style="width:86%"></span>
+            </div>
+            <div class="toast k-toast"><svg class="i"><use href="#i-check"/></svg><span class="en">Saved. 4 areas removed for good.</span><span class="vi">Đã lưu. 4 vùng đã bị xóa hẳn.</span></div>
+            <span class="cur k-cur"></span>
+          </div>
+
+          <!-- 2. Ký số -->
+          <div class="scene s-sign" data-s="sign">
+            <div class="bar"><svg class="i"><use href="#i-sign"/></svg><span class="en">Drag a box where the signature should appear.</span><span class="vi">Kéo một khung ở chỗ muốn đặt chữ ký.</span></div>
+            <div class="okbar k-ok"><svg class="i"><use href="#i-badge"/></svg><span class="en">Signed, and all signatures are valid.</span><span class="vi">Đã ký, mọi chữ ký đều hợp lệ.</span></div>
+            <div class="paper">
+              <h5 class="en">SERVICE AGREEMENT</h5><h5 class="vi">HỢP ĐỒNG DỊCH VỤ</h5>
+              <span class="l" style="width:94%"></span><span class="l" style="width:88%"></span><span class="l" style="width:91%"></span><span class="l" style="width:60%"></span>
+              <div class="sigarea">
+                <span class="drag k-drag"></span>
+                <div class="nd30 k-nd30"><span class="seal">ABC</span><span class="scr">Nguyen Van A</span><span class="txt">CÔNG TY ABC<br>2026-12-15T09:30:00+07:00</span></div>
+              </div>
+            </div>
+            <div class="dlg k-dlg">
+              <b class="en">Sign document</b><b class="vi">Ký tài liệu</b>
+              <label class="en">Digital ID</label><label class="vi">Digital ID</label>
+              <span class="sel">Nguyen Van A · USB token</span>
+              <span class="chk">☑ <span class="en">Use the Decree 30 template</span><span class="vi">Dùng mẫu Nghị định 30</span></span>
+              <u class="btnx k-signbtn"><span class="en">Sign</span><span class="vi">Ký</span></u>
+            </div>
+            <span class="cur k-cur"></span>
+          </div>
+
+          <!-- 3. Điền và ký -->
+          <div class="scene s-fill" data-s="fill">
+            <div class="bar fs"><span class="en">Fill &amp; Sign</span><span class="vi">Điền và ký</span>
+              <i class="on">T</i><i>✓</i><i>✕</i><i>•</i><i>—</i><i>▦</i><span class="mk"><span class="en">Signature</span><span class="vi">Chữ ký</span></span><span class="mk"><span class="en">Initials</span><span class="vi">Tên viết tắt</span></span><u class="lnk"><span class="en">Done</span><span class="vi">Xong</span></u></div>
+            <div class="paper">
+              <h5 class="en">LEAVE REQUEST</h5><h5 class="vi">ĐƠN XIN NGHỈ PHÉP</h5>
+              <p class="fr"><span class="en">Full name</span><span class="vi">Họ và tên</span><span class="ln"><span class="typed k-type">Nguyen Van A</span></span></p>
+              <p class="fr"><span class="en">Leave type</span><span class="vi">Loại nghỉ</span><span class="bx"><b class="k-tick">✓</b></span><span class="en">Annual</span><span class="vi">Phép năm</span><span class="bx"></span><span class="en">Unpaid</span><span class="vi">Không lương</span></p>
+              <p class="fr"><span class="en">Date</span><span class="vi">Ngày</span><span class="ln"><span class="k-date">15/12/2026</span></span></p>
+              <p class="fr"><span class="en">Signature</span><span class="vi">Chữ ký</span><span class="ln tall"><svg class="hand k-hand" viewBox="0 0 160 44"><path fill="none" stroke="#1a3fa8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M6 32c10-20 18-26 22-14s-6 18 2 10 12-22 18-16-4 20 4 14 10-12 16-8 2 10 10 6 14-10 22-8 10 6 20 2 14-6 30-8"/></svg></span></p>
+            </div>
+            <span class="cur k-cur"></span>
+          </div>
+
+          <!-- 4. Chép chữ TCVN3 -->
+          <div class="scene s-copy" data-s="copy">
+            <div class="paper">
+              <h5>HỢP ĐỒNG MUA BÁN</h5>
+              <p class="old"><span class="selx k-sel"></span>Căn cứ Bộ luật Dân sự năm 2015 và nhu cầu của hai bên, hôm nay chúng tôi gồm có:</p>
+              <span class="l" style="width:90%"></span><span class="l" style="width:84%"></span><span class="l" style="width:72%"></span>
+            </div>
+            <div class="ctx k-ctx">
+              <span><span class="en">Copy</span><span class="vi">Chép</span><em>Ctrl+C</em></span>
+              <span class="hot k-hot"><span class="en">Copy as Unicode (from TCVN3) ✓</span><span class="vi">Chép, đổi TCVN3 sang Unicode ✓</span></span>
+              <span><span class="en">Copy as Unicode (from VNI)</span><span class="vi">Chép, đổi VNI sang Unicode</span></span>
+              <span><span class="en">Highlight selection</span><span class="vi">Tô sáng phần đã chọn</span></span>
+              <hr><span><span class="en">Hand tool</span><span class="vi">Công cụ bàn tay</span><em>Space</em></span>
+              <span><span class="en">Zoom in</span><span class="vi">Phóng to</span><em>Ctrl+<span class="en">scroll</span><span class="vi">cuộn</span></em></span>
+            </div>
+            <div class="paste k-paste">
+              <div><small class="en">Plain copy pastes as</small><small class="vi">Chép thường sẽ ra</small><s>C¨n cø Bé luËt D©n sù n¨m 2015…</s></div>
+              <div><small class="en">Ultra PDF pastes as</small><small class="vi">Ultra PDF chép ra</small><b>Căn cứ Bộ luật Dân sự năm 2015…</b></div>
+            </div>
+            <span class="cur k-cur"></span>
+          </div>
+
+          <!-- 5. Hóa đơn XML -->
+          <div class="scene s-invoice" data-s="invoice">
+            <div class="bar"><svg class="i"><use href="#i-receipt"/></svg><span class="en">E-invoice viewer (XML)</span><span class="vi">Xem hóa đơn điện tử (XML)</span><u class="btnx k-print"><svg class="i"><use href="#i-print"/></svg><span class="en">Print</span><span class="vi">In</span></u></div>
+            <pre class="xml k-xml">&lt;HDon&gt;
+  &lt;DLHDon&gt;
+    &lt;TTChung&gt;
+      &lt;KHMSHDon&gt;1&lt;/KHMSHDon&gt;
+      &lt;KHHDon&gt;C26TAA&lt;/KHHDon&gt;
+      &lt;SHDon&gt;123&lt;/SHDon&gt;
+      &lt;NLap&gt;2026-12-15&lt;/NLap&gt;
+    &lt;/TTChung&gt;
+    &lt;NDHDon&gt;
+      &lt;NBan&gt;&lt;Ten&gt;CONG TY ABC&lt;/Ten&gt;…
+      &lt;HHDVu&gt;&lt;THHDVu&gt;Bảo trì hệ thống…</pre>
+            <div class="inv k-inv">
+              <h5>HÓA ĐƠN GIÁ TRỊ GIA TĂNG</h5>
+              <div class="im"><span><span class="en">Template</span><span class="vi">Mẫu số</span> 1</span><span><span class="en">Series</span><span class="vi">Ký hiệu</span> C26TAA</span><span><span class="en">No.</span><span class="vi">Số</span> 123</span><span><span class="en">Date</span><span class="vi">Ngày lập</span> 15/12/2026</span></div>
+              <div class="ip"><div><b class="en">Seller</b><b class="vi">Đơn vị bán hàng</b>Công ty ABC</div><div><b class="en">Buyer</b><b class="vi">Người mua hàng</b>Công ty XYZ</div></div>
+              <table><tr><th><span class="en">Goods, services</span><span class="vi">Tên hàng hóa, dịch vụ</span></th><th><span class="en">Qty</span><span class="vi">SL</span></th><th><span class="en">Amount</span><span class="vi">Thành tiền</span></th></tr>
+                <tr><td><span class="en">System maintenance</span><span class="vi">Bảo trì hệ thống</span></td><td>12</td><td>12.000.000</td></tr>
+                <tr><td><span class="en">Network switch</span><span class="vi">Bộ chuyển mạch</span></td><td>2</td><td>3.000.000</td></tr>
+                <tr><td colspan="2"><span class="en">VAT 8%</span><span class="vi">Tiền thuế GTGT 8%</span></td><td>1.200.000</td></tr>
+                <tr class="tot"><td colspan="2"><span class="en">Total payment</span><span class="vi">Tổng tiền thanh toán</span></td><td>16.200.000</td></tr></table>
+            </div>
+            <span class="cur k-cur"></span>
+          </div>
+        </div>
+        <button class="dplay" type="button" aria-label="Pause / Tạm dừng"><svg class="i"><use href="#i-pause"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="features">
   <div class="wrap">
     <div class="head rv">
       <span class="kicker vi">Tính năng</span><span class="kicker en">Features</span>
       <h2 class="vi">Một ứng dụng, đủ việc cho cả ngày làm việc với PDF</h2>
       <h2 class="en">One app for a full day of PDF work</h2>
-      <p class="vi">Từ sửa một con số trong hợp đồng đến ký số, OCR bản scan hay gộp cả chục tệp, mọi thứ nằm trong cùng một cửa sổ, mở nhiều tài liệu theo tab.</p>
-      <p class="en">From fixing one number in a contract to signing, running OCR on a scan or merging a dozen files, it all happens in one window with tabbed documents.</p>
+      <p class="vi">Mọi thứ nằm trong một cửa sổ, mở nhiều tài liệu theo tab. Thẻ có nhãn <em class="new">Mới</em> là phần thêm ở bản 1.0 beta.</p>
+      <p class="en">Everything lives in one window with tabbed documents. Cards marked <em class="new">New</em> were added in 1.0 beta.</p>
     </div>
     <div class="grid">
       <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-edit"/></svg></span>
         <h3 class="vi">Sửa chữ như văn bản</h3><h3 class="en">Edit text like a document</h3>
-        <p class="vi">Sửa cả đoạn chữ có sẵn: chữ cũ được xóa thật, đoạn mới tự xuống dòng trong khung cũ và giữ phông gốc nếu máy có phông đó. Thêm chữ, ảnh, chữ ký tay.</p>
-        <p class="en">Edit whole paragraphs: old text is truly removed, new text reflows in the original box and keeps the original font when it is installed. Add text, images and handwritten signatures.</p></article>
+        <p class="vi">Sửa cả đoạn chữ có sẵn: chữ cũ bị xóa thật, đoạn mới tự xuống dòng trong khung cũ và dùng đúng phông gốc nếu máy có phông đó. Thêm chữ, ảnh, che trắng, hoàn tác mọi thao tác.</p>
+        <p class="en">Edit whole paragraphs of existing text: the old text is really removed, the new text wraps inside the original box and keeps the original font when it is installed. Add text and images, white out, undo anything.</p></article>
       <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-chat"/></svg></span>
-        <h3 class="vi">Bình luận và đánh dấu</h3><h3 class="en">Comments and markup</h3>
-        <p class="vi">Ghi chú dán, tô sáng, gạch chân, gạch ngang, mũi tên, khung, con dấu. Bảng bình luận đọc được cả bình luận có sẵn trong tệp.</p>
-        <p class="en">Sticky notes, highlight, underline, strikethrough, arrows, shapes and stamps. The comments panel also reads comments already in the file.</p></article>
+        <h3 class="vi">Bình luận và duyệt <em class="new">Mới</em></h3><h3 class="en">Comment and review <em class="new">New</em></h3>
+        <p class="vi">Ghi chú, khung, mũi tên, con dấu, chú thích có mũi tên. Tô sáng, gạch chân, gạch ngang bằng cách bôi chữ theo dòng. Trả lời và đặt trạng thái. Nay sửa và xóa được cả bình luận có sẵn trong tệp; xuất, nhập FDF và XFDF.</p>
+        <p class="en">Notes, shapes, arrows, stamps and callouts. Highlight, underline or strike out by selecting the text line by line. Reply and set a status. You can now edit and delete comments already in the file, and export or import FDF and XFDF.</p></article>
+      <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-pen"/></svg></span>
+        <h3 class="vi">Điền và ký</h3><h3 class="en">Fill &amp; Sign</h3>
+        <p class="vi">Điền form có sẵn hoặc đặt chữ, dấu tích, ngày hôm nay lên form không có ô nhập. Vẽ chữ ký và tên viết tắt một lần, lần sau bấm lên trang để đặt. Tạo ô form mới khi cần.</p>
+        <p class="en">Fill existing forms, or place text, check marks and today's date on forms without fields. Draw your signature and initials once, then click the page to place them. Create new form fields when you need them.</p></article>
       <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-sign"/></svg></span>
-        <h3 class="vi">Ký số, dấu thời gian, xác thực</h3><h3 class="en">Sign, timestamp, verify</h3>
-        <p class="vi">Ký bằng USB token, tệp .pfx/.p12 hoặc chứng thư trong Windows, chuẩn PAdES SHA-256. Đóng dấu thời gian cho tài liệu, và mở tệp đã ký là biết chữ ký hợp lệ hay tài liệu đã bị sửa.</p>
-        <p class="en">Sign with a USB token, a .pfx/.p12 file or a certificate in Windows, PAdES with SHA-256. Timestamp the document, and opening a signed file tells you whether each signature is valid and the file intact.</p></article>
+        <h3 class="vi">Ký số theo Nghị định 30 <em class="new">Mới</em></h3><h3 class="en">Digital signatures <em class="new">New</em></h3>
+        <p class="vi">Ký bằng USB token, chứng thư trong Windows hoặc tệp .pfx; đóng dấu thời gian và xác thực chữ ký. Có mẫu chữ ký theo Nghị định 30, và lưu nối nên chữ ký cũ vẫn hợp lệ khi bạn ký thêm.</p>
+        <p class="en">Sign with a USB token, a Windows certificate or a .pfx file; add trusted timestamps and validate signatures. Includes a template that follows Vietnam's Decree 30, and incremental saving keeps earlier signatures valid.</p></article>
+      <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-redact"/></svg></span>
+        <h3 class="vi">Che thông tin theo mẫu <em class="new">Mới</em></h3><h3 class="en">Redact by pattern <em class="new">New</em></h3>
+        <p class="vi">Gõ một từ, hoặc chọn mẫu số CCCD, số điện thoại, email, mã số thuế, rồi đánh dấu tất cả trên mọi trang cùng lúc. Khi lưu, vùng che bị xóa sạch, chữ bên dưới không còn. Xóa luôn thông tin ẩn như metadata, mã script.</p>
+        <p class="en">Type a word, or pick ID card numbers, phone numbers, emails and tax codes, and mark every match on every page at once. When you save, marked areas are cleanly removed, with no text left underneath. Strip hidden data like metadata and scripts too.</p></article>
       <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-scan"/></svg></span>
-        <h3 class="vi">OCR tiếng Việt và tiếng Anh</h3><h3 class="en">Vietnamese and English OCR</h3>
-        <p class="vi">Biến bản scan thành PDF tìm, chọn và sao chép được chữ. Nhận dạng chạy ngay trên máy, không gửi ảnh đi đâu.</p>
-        <p class="en">Turn scans into PDFs you can search, select and copy from. Recognition runs locally, nothing is uploaded.</p></article>
+        <h3 class="vi">OCR và chép chữ <em class="new">Mới</em></h3><h3 class="en">OCR and copy text <em class="new">New</em></h3>
+        <p class="vi">OCR tiếng Việt và tiếng Anh ngay trên máy. Chọn và chép chữ được cả sau khi OCR. Tệp cũ gõ bằng phông TCVN3 hay VNI được đổi sang Unicode khi chép chữ hoặc chép liên kết, không còn ra chữ lỗi.</p>
+        <p class="en">Vietnamese and English OCR on your own PC. Select and copy text, even after OCR. Old files typed in TCVN3 or VNI fonts are converted to Unicode when you copy text or links, so it comes out right.</p></article>
+      <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-receipt"/></svg></span>
+        <h3 class="vi">Xem hóa đơn điện tử XML <em class="new">Mới</em></h3><h3 class="en">E-invoice XML viewer <em class="new">New</em></h3>
+        <p class="vi">Mở tệp XML hóa đơn điện tử và xem như tờ hóa đơn: mẫu số, ký hiệu, bên bán, bên mua, hàng hóa, tiền thuế, tổng tiền. In ra giấy chỉ với một nút.</p>
+        <p class="en">Open a Vietnamese e-invoice XML file and read it as a proper invoice: template, series, seller, buyer, items, VAT and total. Print it with one button.</p></article>
       <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-export"/></svg></span>
         <h3 class="vi">Chuyển đổi hai chiều</h3><h3 class="en">Convert both ways</h3>
-        <p class="vi">Xuất sang Word, Excel (nhận ra bảng, số thành số), PowerPoint, ảnh PNG/JPEG, chữ thuần. Ảnh và tệp Office sang PDF.</p>
-        <p class="en">Export to Word, Excel (detects tables, numbers stay numbers), PowerPoint, PNG/JPEG and plain text. Turn images and Office files into PDF.</p></article>
+        <p class="vi">Xuất sang Word, Excel (nhận ra bảng), PowerPoint, chữ thuần, ảnh PNG/JPEG. Ảnh và tệp Office sang PDF. Lưu thành PDF/A-2b để lưu trữ lâu dài.</p>
+        <p class="en">Export to Word, Excel (tables detected), PowerPoint, plain text and PNG/JPEG. Turn images and Office files into PDF. Save as PDF/A-2b for long-term archiving.</p></article>
       <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-layers"/></svg></span>
-        <h3 class="vi">Sắp xếp, gộp, tách, nén</h3><h3 class="en">Organize, merge, split, compress</h3>
-        <p class="vi">Kéo thả đổi thứ tự trang, xoay, xóa, chèn, trích trang. Gộp nhiều tệp, tách theo khoảng, nén ảnh ba mức nhẹ, vừa, mạnh.</p>
-        <p class="en">Drag pages to reorder, rotate, delete, insert or extract them. Merge files, split by range and compress images at three levels.</p></article>
-      <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-eraser"/></svg></span>
-        <h3 class="vi">Xóa vĩnh viễn thông tin mật</h3><h3 class="en">Permanent redaction</h3>
-        <p class="vi">Che và xóa thật nội dung nhạy cảm, tìm rồi xóa mọi kết quả cùng lúc. Gỡ thông tin ẩn: metadata, JavaScript, tệp đính kèm.</p>
-        <p class="en">Black out and truly remove sensitive content, or find and redact every match at once. Strip hidden data: metadata, JavaScript, attachments.</p></article>
+        <h3 class="vi">Sắp trang và in <em class="new">Mới</em></h3><h3 class="en">Organize and print <em class="new">New</em></h3>
+        <p class="vi">Kéo thả sắp trang, gộp, tách, nén, so sánh hai bản PDF. Mở nhanh tệp hàng trăm trang và in theo khoảng trang, ví dụ 1-3, 8, 12-15.</p>
+        <p class="en">Drag to reorder pages, merge, split, compress and compare two PDFs. Large files with hundreds of pages open quickly, and you can print page ranges like 1-3, 8, 12-15.</p></article>
       <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-lock"/></svg></span>
-        <h3 class="vi">Mật khẩu, form, hình mờ</h3><h3 class="en">Passwords, forms, watermarks</h3>
-        <p class="vi">Đặt và gỡ mật khẩu AES-256. Điền và tạo form. Hình mờ, đầu trang, chân trang, số trang, số Bates, mục lục.</p>
-        <p class="en">Add or remove AES-256 passwords. Fill and create forms. Watermarks, headers, footers, page numbers, Bates numbering and bookmarks.</p></article>
-      <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-compare"/></svg></span>
-        <h3 class="vi">So sánh và lưu trữ</h3><h3 class="en">Compare and archive</h3>
-        <p class="vi">So sánh hai bản PDF, đánh dấu chữ bị xóa và chữ thêm mới. Lưu thành PDF/A-2b để lưu trữ lâu dài.</p>
-        <p class="en">Compare two PDFs with deleted and added text marked on each page. Save as PDF/A-2b for long-term archiving.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="band soft">
-  <div class="wrap rows">
-    <div class="row rv">
-      <div>
-        <span class="kicker vi">Sửa nội dung</span><span class="kicker en">Content editing</span>
-        <h3 class="vi">Sửa một câu trong hợp đồng mà không phải làm lại cả tệp</h3>
-        <h3 class="en">Fix a sentence in a contract without redoing the whole file</h3>
-        <p class="vi">Bấm vào đoạn chữ, gõ như trong trình soạn thảo. Ultra PDF xóa chữ cũ khỏi trang và dàn lại đoạn mới trong đúng khung cũ.</p>
-        <p class="en">Click a paragraph and type as you would in a word processor. Ultra PDF removes the old text from the page and lays out the new paragraph in the same box.</p>
-        <ul>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Giữ phông gốc nếu máy có phông đó, không có thì dùng phông gần nhất</span><span class="en">Keeps the original font when installed, otherwise the closest match</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Hoàn tác, làm lại cả thao tác trang như xoay, xóa, chèn</span><span class="en">Undo and redo, page operations included</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Hỏi lưu khi đóng tab mà còn phần sửa chưa lưu</span><span class="en">Asks to save before closing a tab with unsaved edits</span></li>
-        </ul>
-      </div>
-      <div class="vis" aria-hidden="true">
-        <div class="mini"><small class="vi">Trước</small><small class="en">Before</small><span class="vi">Thời hạn hợp đồng là <s>12 tháng</s> kể từ ngày ký.</span><span class="en">The agreement term is <s>12 months</s> from signing.</span></div>
-        <span class="arrow">↓</span>
-        <div class="mini"><small class="vi">Sau khi sửa trong Ultra PDF</small><small class="en">After editing in Ultra PDF</small><span class="vi">Thời hạn hợp đồng là <ins>24 tháng</ins> kể từ ngày ký.</span><span class="en">The agreement term is <ins>24 months</ins> from signing.</span></div>
-      </div>
-    </div>
-
-    <div class="row rv">
-      <div>
-        <span class="kicker vi">Mới ở bản 0.7 · Ký số</span><span class="kicker en">New in 0.7 · Digital signatures</span>
-        <h3 class="vi">Ký số đầy đủ trong menu Bảo vệ</h3>
-        <h3 class="en">Full digital signing in the Protect menu</h3>
-        <p class="vi">Kéo khung ở chỗ muốn ký rồi ký ngay, hoặc đặt nhiều khung rồi ký lần lượt. Digital ID gom chứng thư trong Windows, USB token (VNPT-CA, Viettel-CA, BKAV… sau khi cài driver) và tệp .pfx/.p12 vào một danh sách.</p>
-        <p class="en">Drag a box where you want to sign and sign right away, or place several boxes and sign them in turn. Digital IDs gather Windows certificates, USB tokens (after installing the driver) and .pfx/.p12 files in one list.</p>
-        <ul>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Kiểu chữ ký lưu lại dùng nhiều lần: tên viết tay, chữ ký vẽ hoặc ảnh, kèm dòng chữ tự chọn</span><span class="en">Reusable signature styles: handwritten name, drawn signature or image, with the text lines you choose</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Đóng dấu thời gian cho cả tài liệu (RFC 3161)</span><span class="en">Document timestamps (RFC 3161)</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Xác thực từng chữ ký: hợp lệ, chưa rõ người ký hay không hợp lệ; xem lại bản lúc ký</span><span class="en">Each signature is checked as valid, unknown signer or invalid; view the version that was signed</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Danh sách chứng thư tin cậy, thêm từ tệp hoặc ngay từ chữ ký đã nhận</span><span class="en">Trusted certificates, added from a file or straight from a signature you received</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Không lưu mật khẩu tệp .pfx hay mã PIN token</span><span class="en">.pfx passwords and token PINs are never stored</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Tiếng Việt có dấu đầy đủ trong khung chữ ký</span><span class="en">Full Vietnamese diacritics in the signature box</span></li>
-                  </ul>
-      </div>
-      <div class="vis" aria-hidden="true">
-        <div class="panel">
-          <div class="ph"><svg class="i"><use href="#i-sign"/></svg><span class="vi">Chữ ký số</span><span class="en">Signatures</span></div>
-          <div class="pr"><span class="ok"><svg class="i"><use href="#i-check"/></svg><span class="vi">Chữ ký hợp lệ</span><span class="en">Signature valid</span></span><span class="pill">PAdES</span></div>
-          <div class="pr"><span><b class="vi">Người ký: Nguyễn Văn A</b><b class="en">Signed by: Nguyen Van A</b><br><span class="muted vi">Tài liệu chưa bị sửa sau khi ký</span><span class="muted en">Document unchanged since signing</span></span></div>
-          <div class="pr"><span class="muted vi">Lý do: Phê duyệt · Nơi ký: TP.HCM</span><span class="muted en">Reason: Approval · Location: Ho Chi Minh City</span></div>
-        </div>
-        <p class="caption" style="text-align:left"><span class="vi">Tên người ký là ví dụ.</span><span class="en">Signer name is an example.</span></p>
-      </div>
-    </div>
-
-    <div class="row rv">
-      <div>
-        <span class="kicker vi">Nhận dạng chữ</span><span class="kicker en">Text recognition</span>
-        <h3 class="vi">Bản scan cũng tìm và chép được chữ</h3>
-        <h3 class="en">Even scans become searchable</h3>
-        <p class="vi">OCR thêm một lớp chữ ẩn dưới ảnh trang. Bạn tìm bằng Ctrl+F, bôi đen và sao chép như tệp PDF thường, kể cả tiếng Việt có dấu.</p>
-        <p class="en">OCR adds a hidden text layer under the page image. Search with Ctrl+F, select and copy as in any normal PDF, Vietnamese diacritics included.</p>
-        <ul>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Chạy trên máy, không cần mạng</span><span class="en">Runs offline on your PC</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="vi">Chính xác nhất với bản scan rõ, khoảng 300 dpi</span><span class="en">Most accurate on clean scans around 300 dpi</span></li>
-        </ul>
-      </div>
-      <div class="vis" aria-hidden="true">
-        <div class="scan"><small class="vi">Bản scan sau OCR</small><small class="en">Scan after OCR</small><span class="vi">HÓA ĐƠN GIÁ TRỊ GIA TĂNG<br>Ngày 12 tháng 12 năm 2026<br><span class="sel">Tổng cộng tiền thanh toán: 18.450.000 đ</span></span><span class="en">VAT INVOICE<br>Date: 12 December 2026<br><span class="sel">Total amount due: 18,450,000 VND</span></span></div>
-        <div class="mini"><small class="vi">Đã chép vào bộ nhớ tạm</small><small class="en">Copied to clipboard</small><span class="vi">Tổng cộng tiền thanh toán: 18.450.000 đ</span><span class="en">Total amount due: 18,450,000 VND</span></div>
-      </div>
+        <h3 class="vi">Tệp có mật khẩu <em class="new">Mới</em></h3><h3 class="en">Password-protected files <em class="new">New</em></h3>
+        <p class="vi">Mở, sửa và lưu tệp có mật khẩu mà không phải gỡ mật khẩu trước. Đặt hoặc gỡ mật khẩu AES-256 khi cần.</p>
+        <p class="en">Open, edit and save password-protected files without removing the password first. Add or remove AES-256 passwords when you need to.</p></article>
+      <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-ruler"/></svg></span>
+        <h3 class="vi">Đo và chụp vùng</h3><h3 class="en">Measure and snapshot</h3>
+        <p class="vi">Đo khoảng cách, chu vi, diện tích trên bản vẽ theo tỉ lệ. Kéo quanh một vùng để chép thành ảnh 96, 150 hoặc 300 dpi.</p>
+        <p class="en">Measure distance, perimeter and area on drawings at any scale. Drag around an area to copy it as an image at 96, 150 or 300 dpi.</p></article>
+      <article class="feat rv"><span class="ic"><svg class="i"><use href="#i-book"/></svg></span>
+        <h3 class="vi">Đọc thoải mái <em class="new">Mới</em></h3><h3 class="en">Comfortable reading <em class="new">New</em></h3>
+        <p class="vi">Ctrl+cuộn để phóng to, công cụ bàn tay, menu chuột phải. Chia đôi khung, xem hai tệp cạnh nhau, chế độ đọc, nền ban đêm hoặc giấy ngà. Không chạy mã script trong PDF.</p>
+        <p class="en">Ctrl+scroll to zoom, a hand tool and a right-click menu. Split view, two files side by side, reading mode, and night or sepia pages. Scripts inside PDFs never run.</p></article>
     </div>
   </div>
 </section>
@@ -284,20 +388,20 @@
     <div class="dl">
       <div class="box main rv">
         <div class="prod"><img src="assets/icon.png" alt="" width="64" height="64">
-          <div><h3>Ultra PDF <span data-ver>0.7.1</span></h3><p><span class="vi">Bộ cài cho Windows 64-bit · <span data-size>13,9 MB</span></span><span class="en">Installer for 64-bit Windows · <span data-size>13.9 MB</span></span></p></div></div>
+          <div><h3>Ultra PDF <span data-ver>1.0.0-beta.2</span></h3><p><span class="vi">Bộ cài cho Windows 64-bit · <span data-size>13,9 MB</span></span><span class="en">Installer for 64-bit Windows · <span data-size>13.9 MB</span></span></p></div></div>
         <div class="dlrow">
-          <a class="btn solid" data-setup href="downloads/UltraPDF-Setup-0.7.1.exe"><svg class="i"><use href="#i-download"/></svg><span class="vi">Tải bộ cài (.exe)</span><span class="en">Download installer (.exe)</span></a>
-          <a class="btn small" style="border:1px solid var(--line);color:var(--ink)" href="downloads/Ultra-PDF.exe"><span class="vi">Bản chạy không cần cài · 30,9 MB</span><span class="en">Portable version · 30.9 MB</span></a>
+          <a class="btn solid" data-setup href="downloads/UltraPDF-Setup-1.0.0-beta.2.exe"><svg class="i"><use href="#i-download"/></svg><span class="vi">Tải bộ cài (.exe)</span><span class="en">Download installer (.exe)</span></a>
+          <a class="btn small" style="border:1px solid var(--line);color:var(--ink)" href="downloads/Ultra-PDF.exe"><span class="vi">Bản chạy không cần cài · 31,1 MB</span><span class="en">Portable version · 31.1 MB</span></a>
         </div>
         <div class="hash">
           <span class="vi">Mã kiểm tra SHA-256 của bộ cài:</span><span class="en">Installer SHA-256 checksum:</span>
-          <code>ae88659eb5fa73632408efbfb99a11c7edbe7ebe48ed888b57fdbcf40cabcc45</code>
-          <button class="copy" data-copy="ae88659eb5fa73632408efbfb99a11c7edbe7ebe48ed888b57fdbcf40cabcc45"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
+          <code>8d5f4e5ddc86ace041bb7234723875920030543b37d827a2510dfc65c516fefd</code>
+          <button class="copy" data-copy="8d5f4e5ddc86ace041bb7234723875920030543b37d827a2510dfc65c516fefd"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
           <p style="margin-top:12px"><span class="vi">Mã SHA-256 của bản không cần cài (Ultra-PDF.exe):</span><span class="en">Portable version (Ultra-PDF.exe) SHA-256:</span></p>
-          <code>3d487a5f19e07d52b453c964000fc36680479112d96370640ec9ce617ac3f5c2</code>
-          <button class="copy" data-copy="3d487a5f19e07d52b453c964000fc36680479112d96370640ec9ce617ac3f5c2"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
+          <code>5c43921122693a6d251435afcfb26cc85d7a1b1143c7e25669998fbbba14d3d2</code>
+          <button class="copy" data-copy="5c43921122693a6d251435afcfb26cc85d7a1b1143c7e25669998fbbba14d3d2"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
           <p style="margin-top:12px"><span class="vi">Kiểm tra trên máy bằng PowerShell hoặc CMD:</span><span class="en">Check it on your PC with PowerShell or CMD:</span></p>
-          <pre>certutil -hashfile UltraPDF-Setup-0.7.1.exe SHA256</pre>
+          <pre>certutil -hashfile UltraPDF-Setup-1.0.0-beta.2.exe SHA256</pre>
         </div>
         <div class="warn">
           <b class="vi">Windows có thể hiện cảnh báo khi chạy bộ cài</b><b class="en">Windows may show a warning when you run the installer</b>
@@ -331,11 +435,11 @@
       <details class="rv"><summary><span class="vi">Vì sao Windows cảnh báo khi cài?</span><span class="en">Why does Windows warn me during install?</span></summary>
         <div><p class="vi">Bộ cài chưa được ký mã bằng chứng thư nhà phát hành có trả phí, nên Windows SmartScreen chưa nhận ra tên tác giả. Bạn có thể đối chiếu mã SHA-256 ở mục Tải về để chắc tệp không bị thay đổi.</p><p class="en">The installer is not yet signed with a paid publisher certificate, so SmartScreen does not recognize the author yet. Compare the SHA-256 checksum in the Download section to make sure the file is unchanged.</p></div></details>
       <details class="rv"><summary><span class="vi">Ultra PDF còn thiếu gì?</span><span class="en">What is Ultra PDF still missing?</span></summary>
-        <div><p class="vi">Bản 0.7 còn đang hoàn thiện một số phần:</p><p class="en">Version 0.7 is still working on a few things:</p>
-          <ul class="vi"><li>Chưa sửa được chữ nằm dọc hoặc xoay nghiêng; tệp có mật khẩu cần gỡ mật khẩu trước khi sửa</li><li>Xuất PowerPoint: mỗi slide là ảnh của trang, chưa sửa được chữ trên slide</li><li>Xuất Word: bảng và bố cục nhiều cột thành đoạn văn thường</li><li>Chưa có công cụ trợ năng, chuỗi thao tác tự động, ký điện tử nhiều người qua mạng</li></ul>
-          <ul class="en"><li>Vertical or rotated text cannot be edited yet; password-protected files must be unlocked before editing</li><li>PowerPoint export: each slide is an image of the page, text is not editable on the slide</li><li>Word export: tables and multi-column layouts become plain paragraphs</li><li>No accessibility tagging, action sequences or online multi-party e-signing yet</li></ul></div></details>
+        <div><p class="vi">Bản 1.0 đang ở giai đoạn beta, còn một số phần đang hoàn thiện:</p><p class="en">Version 1.0 is in beta, and a few things are still in progress:</p>
+          <ul class="vi"><li>Chưa sửa được chữ nằm dọc hoặc xoay nghiêng</li><li>Xuất PowerPoint: mỗi slide là ảnh của trang, chưa sửa được chữ trên slide</li><li>Xuất Word: bảng và bố cục nhiều cột thành đoạn văn thường</li><li>Chưa có công cụ trợ năng, chuỗi thao tác tự động, ký điện tử nhiều người qua mạng</li></ul>
+          <ul class="en"><li>Vertical or rotated text cannot be edited yet</li><li>PowerPoint export: each slide is an image of the page, text is not editable on the slide</li><li>Word export: tables and multi-column layouts become plain paragraphs</li><li>No accessibility tagging, action sequences or online multi-party e-signing yet</li></ul></div></details>
       <details class="rv"><summary><span class="vi">Giao diện có tiếng Việt không?</span><span class="en">Is there a Vietnamese interface?</span></summary>
-        <div><p class="vi">Có. Ultra PDF có giao diện tiếng Anh và tiếng Việt, đổi ở Xem › Ngôn ngữ. Có cả giao diện sáng, tối hoặc theo Windows.</p><p class="en">Yes. Ultra PDF comes in English and Vietnamese; switch in View › Language. Light, dark and follow-Windows themes are included.</p></div></details>
+        <div><p class="vi">Có. Ultra PDF mặc định tiếng Anh, chuyển sang tiếng Việt ở View › Language (Xem › Ngôn ngữ) và app nhớ lựa chọn. Có cả giao diện sáng, tối hoặc theo Windows.</p><p class="en">Yes. Ultra PDF starts in English; switch to Vietnamese in View › Language and the app remembers your choice. Light, dark and follow-Windows themes are included.</p></div></details>
     </div>
   </div>
 </section>
@@ -376,7 +480,7 @@
   <h3 id="donate-t"><span class="vi">Mời tác giả một cốc cà phê</span><span class="en">Buy me a coffee</span></h3>
   <p class="vi">Ultra PDF miễn phí, không quảng cáo, không bắt đăng nhập. Nếu muốn góp một cốc cà phê để tôi duy trì và làm thêm tính năng mới, bạn có thể quét mã QR bằng ứng dụng ngân hàng. Không ủng hộ cũng không sao, cứ bấm tải xuống bên dưới.</p>
   <p class="en">Ultra PDF is free, with no ads and no sign-in. If you would like to buy me a coffee to help keep it going and add new features, scan the QR code with a Vietnamese banking app. No pressure: you can simply continue the download below.</p>
-  <a class="btn solid" id="dl-go" href="downloads/UltraPDF-Setup-0.7.1.exe" download><svg class="i"><use href="#i-download"/></svg><span class="vi">Tiếp tục tải xuống</span><span class="en">Continue download</span></a>
+  <a class="btn solid" id="dl-go" href="downloads/UltraPDF-Setup-1.0.0-beta.2.exe" download><svg class="i"><use href="#i-download"/></svg><span class="vi">Tiếp tục tải xuống</span><span class="en">Continue download</span></a>
 </dialog>
 <script src="assets/site.js"></script>
 </body>
