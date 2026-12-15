@@ -65,6 +65,12 @@
       demo.classList.remove('run'); void demo.offsetWidth;
       const win = demo.querySelector('.win'); if (win && sc.dataset.tab) win.dataset.tab = sc.dataset.tab;
       sc.classList.add('on'); void sc.offsetWidth; sc.classList.add('play');
+      $$('.dcaps p', demo).forEach(p => p.classList.toggle('on', p.dataset.s === key));
+      const st = tabs[idx].parentElement;
+      if (st && st.scrollWidth > st.clientWidth) {
+        const x = tabs[idx].offsetLeft - st.offsetLeft - (st.clientWidth - tabs[idx].offsetWidth) / 2;
+        if (st.scrollTo) st.scrollTo({ left: Math.max(0, x), behavior: reduce ? 'auto' : 'smooth' }); else st.scrollLeft = x;
+      }
       if (!reduce) demo.classList.add('run');
     };
     const sync = () => {
@@ -72,7 +78,7 @@
       demo.classList.toggle('paused', p);
       if (pb) $('use', pb).setAttribute('href', userPaused ? '#i-play' : '#i-pause');
     };
-    tabs.forEach((t, k) => t.addEventListener('click', () => { show(k); t.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }));
+    tabs.forEach((t, k) => t.addEventListener('click', () => show(k)));
     tabs.forEach(t => $('i', t).addEventListener('animationend', () => show(idx + 1)));
     if (pb) pb.addEventListener('click', () => { userPaused = !userPaused; sync(); });
     if ('IntersectionObserver' in window) {
