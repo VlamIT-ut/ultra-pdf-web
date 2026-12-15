@@ -221,3 +221,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+.donate{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:24px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.donate .qr{flex:none;line-height:0}
+.donate img{width:180px;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.donate>div{flex:1 1 220px}
+.donate b{display:block;color:var(--ink);font-size:17px}
+.donate p{margin-top:6px;color:var(--mut);font-size:15px}

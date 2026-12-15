@@ -1,21 +1,3 @@
-/* ===== Sửa thông tin ở đây (Edit your details here) =====
-   Để trống "" thì mục đó tự ẩn. Leave "" to hide an item. */
-const SITE = {
-  version: '0.6.0',
-  setupUrl: 'downloads/UltraPDF-Setup-0.6.0.exe',   // sau này có thể đổi sang link GitHub Releases
-  setupSize: '13,8 MB',
-  setupSha256: '1bc345fed7d1c94f88168b5cba86b5291c859fe861de27ccb41ffde1f0b27942',
-  portableUrl: '',          // ví dụ 'downloads/Ultra-PDF.exe' nếu muốn có bản chạy không cần cài
-  contacts: {
-    email: 'nguyenhuuvanlam17@gmail.com',
-    github: '',             // ví dụ 'https://github.com/ten-cua-anh'
-    linkedin: '',
-    facebook: '',
-    zalo: ''                // ví dụ 'https://zalo.me/09xxxxxxxx'
-  }
-};
-/* ======================================================== */
-
 {
   const root = document.documentElement;
   const $ = (s, el = document) => el.querySelector(s);
@@ -37,41 +19,14 @@ const SITE = {
   $$('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
   setLang(lang);
 
-  // Download details
-  $$('[data-setup]').forEach(a => a.href = SITE.setupUrl);
-  $$('[data-size]').forEach(e => e.textContent = SITE.setupSize);
-  $$('[data-ver]').forEach(e => e.textContent = SITE.version);
-  const sha = $('#sha');
-  if (sha) sha.textContent = SITE.setupSha256;
-  const port = $('#portable');
-  if (port) { if (SITE.portableUrl) port.href = SITE.portableUrl; else port.remove(); }
-  const copy = $('#copy-sha');
-  if (copy) copy.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(SITE.setupSha256); copy.dataset.done = '1'; }
-    catch { const r = document.createRange(); r.selectNodeContents(sha); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-    copy.querySelector('.vi').textContent = copy.dataset.done ? 'Đã chép' : 'Đã chọn, nhấn Ctrl+C';
-    copy.querySelector('.en').textContent = copy.dataset.done ? 'Copied' : 'Selected, press Ctrl+C';
-  });
-
-  // Contacts: only the ones filled in are shown
-  const c = SITE.contacts, box = $('#contacts');
-  const items = [
-    ['email', c.email && 'mailto:' + c.email, c.email, 'i-mail'],
-    ['github', c.github, 'GitHub', 'i-code'],
-    ['linkedin', c.linkedin, 'LinkedIn', 'i-user'],
-    ['facebook', c.facebook, 'Facebook', 'i-user'],
-    ['zalo', c.zalo, 'Zalo', 'i-chat']
-  ].filter(x => x[1]);
-  if (box) {
-    for (const [k, href, label, icon] of items) {
-      const a = document.createElement('a');
-      a.href = href; a.rel = 'noopener'; if (k !== 'email') a.target = '_blank';
-      a.innerHTML = '<svg class="i"><use href="#' + icon + '"/></svg>';
-      a.append(document.createTextNode(label));
-      box.append(a);
-    }
-    if (!items.length) box.remove();
-  }
+  // Copy buttons (SHA-256)
+  $$('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
+    let ok = true;
+    try { await navigator.clipboard.writeText(btn.dataset.copy); }
+    catch { ok = false; const t = btn.previousElementSibling, r = document.createRange(); r.selectNodeContents(t); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+    btn.querySelector('.vi').textContent = ok ? 'Đã chép' : 'Đã chọn, nhấn Ctrl+C';
+    btn.querySelector('.en').textContent = ok ? 'Copied' : 'Selected, press Ctrl+C';
+  }));
 
   // Header shadow, mobile menu, reveal
   const top = $('header.top'), menu = $('#menu'), btn = $('.menu-btn');

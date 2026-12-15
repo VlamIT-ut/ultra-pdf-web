@@ -4,20 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ultra PDF – Sửa PDF dễ như sửa văn bản</title>
-<meta name="claude:search" content="Trang giới thiệu ứng dụng Ultra PDF cho Windows: xem, sửa, ký số, OCR và chuyển đổi PDF ngay trên máy. Trang có phần tính năng, hình minh họa giao diện, khu tải bộ cài, câu hỏi thường gặp và giới thiệu tác giả, chuyển được giữa tiếng Việt và tiếng Anh. Kiểu landing page sản phẩm phần mềm, nền xanh chàm theo màu biểu tượng app.">
 <meta name="t-vi" content="Ultra PDF – Sửa PDF dễ như sửa văn bản">
 <meta name="t-en" content="Ultra PDF – Edit PDFs as easily as a document">
 <meta name="description" content="Ultra PDF: xem, sửa, ký số, OCR tiếng Việt và chuyển đổi PDF cho Windows. Xử lý ngay trên máy, không cần tài khoản. Phần mềm của Nguyễn Hữu Văn Lâm.">
 <meta name="author" content="Nguyễn Hữu Văn Lâm">
 <meta name="theme-color" content="#3647a8">
-<link rel="canonical" href="https://vanlam.site/">
+<link rel="canonical" href="https://www.vanlam.site/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://vanlam.site/">
+<meta property="og:url" content="https://www.vanlam.site/">
 <meta property="og:title" content="Ultra PDF – Sửa PDF dễ như sửa văn bản.">
 <meta property="og:description" content="Xem, sửa, ký số, OCR và chuyển đổi PDF cho Windows. Xử lý ngay trên máy, không cần tài khoản.">
-<meta property="og:image" content="https://vanlam.site/assets/og.png">
+<meta property="og:image" content="https://www.vanlam.site/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="artifact-thumbnail" href="assets/og.png">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -287,12 +285,15 @@
           <div><h3>Ultra PDF <span data-ver>0.6.0</span></h3><p><span class="vi">Bộ cài cho Windows 64-bit · <span data-size>13,8 MB</span></span><span class="en">Installer for 64-bit Windows · <span data-size>13.8 MB</span></span></p></div></div>
         <div class="dlrow">
           <a class="btn solid" data-setup href="downloads/UltraPDF-Setup-0.6.0.exe"><svg class="i"><use href="#i-download"/></svg><span class="vi">Tải bộ cài (.exe)</span><span class="en">Download installer (.exe)</span></a>
-          <a id="portable" class="btn small" style="border:1px solid var(--line);color:var(--ink)" href="#"><span class="vi">Bản chạy không cần cài</span><span class="en">Portable version</span></a>
+          <a class="btn small" style="border:1px solid var(--line);color:var(--ink)" href="downloads/Ultra-PDF.exe"><span class="vi">Bản chạy không cần cài · 30,6 MB</span><span class="en">Portable version · 30.6 MB</span></a>
         </div>
         <div class="hash">
           <span class="vi">Mã kiểm tra SHA-256 của bộ cài:</span><span class="en">Installer SHA-256 checksum:</span>
-          <code id="sha">1bc345fed7d1c94f88168b5cba86b5291c859fe861de27ccb41ffde1f0b27942</code>
-          <button class="copy" id="copy-sha"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
+          <code>1bc345fed7d1c94f88168b5cba86b5291c859fe861de27ccb41ffde1f0b27942</code>
+          <button class="copy" data-copy="1bc345fed7d1c94f88168b5cba86b5291c859fe861de27ccb41ffde1f0b27942"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
+          <p style="margin-top:12px"><span class="vi">Mã SHA-256 của bản không cần cài (Ultra-PDF.exe):</span><span class="en">Portable version (Ultra-PDF.exe) SHA-256:</span></p>
+          <code>f9021a405cf29d9bb36a2c2d6ea961eca9dc2f10221906d77738f28688cb9a5d</code>
+          <button class="copy" data-copy="f9021a405cf29d9bb36a2c2d6ea961eca9dc2f10221906d77738f28688cb9a5d"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
           <p style="margin-top:12px"><span class="vi">Kiểm tra trên máy bằng PowerShell hoặc CMD:</span><span class="en">Check it on your PC with PowerShell or CMD:</span></p>
           <pre>certutil -hashfile UltraPDF-Setup-0.6.0.exe SHA256</pre>
         </div>
@@ -350,7 +351,15 @@
         <p class="bio en">My day job is running systems, managing networks across several sites and helping users. Ultra PDF came from a real need there: a PDF tool strong enough for office work that runs on the PC, needs no sign-in and never uploads your documents.</p>
         <p class="quote vi">“Phần mềm tốt là phần mềm làm xong việc, rồi lặng lẽ tránh sang một bên.”</p>
         <p class="quote en">“Good software gets the job done, then quietly steps aside.”</p>
-        <div class="contacts" id="contacts"></div>
+        <div class="contacts"><a href="mailto:nguyenhuuvanlam17@gmail.com"><svg class="i"><use href="#i-mail"/></svg>nguyenhuuvanlam17@gmail.com</a></div>
+        <div class="donate">
+          <a class="qr" href="assets/donate-qr.png" target="_blank" rel="noopener"><img src="assets/donate-qr.png" alt="Mã QR chuyển khoản ủng hộ tác giả" width="180" height="363" loading="lazy" onerror="this.closest('.donate').remove()"></a>
+          <div>
+            <b class="vi">Mời tác giả một cốc cà phê</b><b class="en">Buy me a coffee</b>
+            <p class="vi">Nếu thấy Ultra PDF hay, hãy ủng hộ tôi một cốc cà phê để tôi có thêm động lực phát triển tính năng mới. Quét mã QR bằng ứng dụng ngân hàng, hoặc bấm vào mã để mở ảnh lớn.</p>
+            <p class="en">If you like Ultra PDF, buy me a coffee to keep new features coming. Scan the QR code with a Vietnamese banking app, or tap it to open the full image.</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
