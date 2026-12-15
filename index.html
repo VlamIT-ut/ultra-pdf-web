@@ -352,13 +352,6 @@
         <p class="quote vi">“Phần mềm tốt là phần mềm làm xong việc, rồi lặng lẽ tránh sang một bên.”</p>
         <p class="quote en">“Good software gets the job done, then quietly steps aside.”</p>
         <div class="contacts"><a href="mailto:nguyenhuuvanlam17@gmail.com"><svg class="i"><use href="#i-mail"/></svg>nguyenhuuvanlam17@gmail.com</a></div>
-        <div class="donate">
-          <a class="qr" href="assets/donate-qr.png" target="_blank" rel="noopener"><img src="assets/donate-qr.png" alt="Mã QR chuyển khoản ủng hộ tác giả" width="180" height="363" loading="lazy" onerror="this.closest('.donate').remove()"></a>
-          <div>
-            <b class="vi">Mời tác giả một cốc cà phê</b><b class="en">Buy me a coffee</b>
-            <p class="vi">Nếu thấy Ultra PDF hay, hãy ủng hộ tôi một cốc cà phê để tôi có thêm động lực phát triển tính năng mới. Quét mã QR bằng ứng dụng ngân hàng, hoặc bấm vào mã để mở ảnh lớn.</p>
-            <p class="en">If you like Ultra PDF, buy me a coffee to keep new features coming. Scan the QR code with a Vietnamese banking app, or tap it to open the full image.</p>
-          </div>
         </div>
       </div>
     </div>
@@ -376,6 +369,14 @@
     </nav>
   </div>
 </footer>
+<dialog id="donate" class="donate-dlg" aria-labelledby="donate-t">
+  <form method="dialog"><button class="x" aria-label="Đóng / Close">&times;</button></form>
+  <a class="qr" href="assets/donate-qr.png" target="_blank" rel="noopener"><img src="assets/donate-qr.png" alt="Mã QR chuyển khoản ủng hộ tác giả"></a>
+  <h3 id="donate-t"><span class="vi">Mời tác giả một cốc cà phê</span><span class="en">Buy me a coffee</span></h3>
+  <p class="vi">Nếu thấy Ultra PDF hay, hãy ủng hộ tôi một cốc cà phê để tôi có thêm động lực phát triển tính năng mới. Quét mã QR bằng ứng dụng ngân hàng.</p>
+  <p class="en">If you like Ultra PDF, buy me a coffee to keep new features coming. Scan the QR code with a Vietnamese banking app.</p>
+  <a class="btn solid" id="dl-go" href="downloads/UltraPDF-Setup-0.6.0.exe" download><svg class="i"><use href="#i-download"/></svg><span class="vi">Tiếp tục tải xuống</span><span class="en">Continue download</span></a>
+</dialog>
 <script src="assets/site.js"></script>
 </body>
 </html>

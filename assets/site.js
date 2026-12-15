@@ -28,6 +28,28 @@
     btn.querySelector('.en').textContent = ok ? 'Copied' : 'Selected, press Ctrl+C';
   }));
 
+  // Download: show the support QR first, then "Continue download".
+  // If the QR image is missing or the browser has no <dialog>, links download as usual.
+  const dlg = $('#donate'), qrImg = dlg && $('img', dlg), go = $('#dl-go');
+  let qrOk = false;
+  const qrReady = () => {
+    qrOk = qrImg.naturalWidth > 0;
+    const r = qrImg.naturalWidth / qrImg.naturalHeight;
+    if (r > .45 && r < .55) qrImg.parentElement.classList.add('crop'); // phone screenshot: show only the QR card
+  };
+  if (qrImg) {
+    if (qrImg.complete) qrReady(); else qrImg.addEventListener('load', qrReady);
+    qrImg.addEventListener('error', () => { qrOk = false; });
+    $$('a[href^="downloads/"]').forEach(a => { if (a !== go) a.addEventListener('click', e => {
+      if (!qrOk || !dlg.showModal) return;
+      e.preventDefault();
+      go.href = a.getAttribute('href');
+      dlg.showModal();
+    }); });
+    go.addEventListener('click', () => setTimeout(() => dlg.close(), 100));
+    dlg.addEventListener('click', e => { const r = dlg.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close(); });
+  }
+
   // Header shadow, mobile menu, reveal
   const top = $('header.top'), menu = $('#menu'), btn = $('.menu-btn');
   addEventListener('scroll', () => top.classList.toggle('scrolled', scrollY > 8), { passive: true });
