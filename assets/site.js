@@ -63,6 +63,7 @@
       scenes.forEach(s => s.classList.remove('on', 'play'));
       const sc = scenes.find(s => s.dataset.s === key);
       demo.classList.remove('run'); void demo.offsetWidth;
+      const win = demo.querySelector('.win'); if (win && sc.dataset.tab) win.dataset.tab = sc.dataset.tab;
       sc.classList.add('on'); void sc.offsetWidth; sc.classList.add('play');
       if (!reduce) demo.classList.add('run');
     };
