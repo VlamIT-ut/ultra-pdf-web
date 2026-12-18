@@ -538,7 +538,7 @@ em.new{font-style:normal;display:inline-block;vertical-align:middle;margin-left:
 .play .k-out{animation:outp 7s both}
 @keyframes outp{0%,56%{opacity:0;transform:translateY(14px)}62%,100%{opacity:1;transform:none}}
 .play.s-export .k-cur{animation:cur-x 7s both}
-@keyframes cur-x{0%{opacity:0;left:40%;top:60%}5%{opacity:1;left:40%;top:60%}20%,24%{opacity:1;left:calc(50% - 90px);top:calc(50% - 62px)}40%,47%{opacity:1;left:calc(50% + 140px);top:calc(50% + 92px)}56%,100%{opacity:0;left:calc(50% + 140px);top:calc(50% + 92px)}}
+@keyframes cur-x{0%{opacity:0;left:40%;top:60%}5%{opacity:1;left:40%;top:60%}20%,24%{opacity:1;left:calc(50% - 137px);top:calc(50% - 42px)}40%,47%{opacity:1;left:calc(50% + 119px);top:calc(50% + 73px)}56%,100%{opacity:0;left:calc(50% + 119px);top:calc(50% + 73px)}}
 
 /* e-invoice: keep its button in view */
 .s-invoice .rbody{justify-content:flex-end}
