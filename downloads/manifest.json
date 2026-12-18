@@ -1,7 +1,7 @@
 {
-  "file": "UltraPDF-Setup-1.0.0-beta.12.exe",
-  "notes": "Xuất PDF sang Word giữ đúng bảng lồng, chữ gõ thêm và chữ ký số; gọn giao diện",
-  "sha256": "284b92b52a4e2587369e5ee5d201c2a19de02d2067a8e3597232301bc3ab18a2",
-  "size": 15783636,
-  "version": "1.0.0-beta.12"
+  "file": "UltraPDF-Setup-1.0.0-rc.1.exe",
+  "notes": "Thêm PDF sang Word, Excel, PowerPoint ở trang chủ; tên nút xuất rõ hơn",
+  "sha256": "c64448da6dbc51b59abcee2b7af9f27a2d7be4087018087e3c0d325ed1fd2a2d",
+  "size": 15783203,
+  "version": "1.0.0-rc.1"
 }
