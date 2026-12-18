@@ -124,7 +124,8 @@ html:not(.js) .dots { display: none; }
 
 /* Home: built for Vietnamese paperwork */
 .vn { padding-bottom: 70px; }
-.vn h2 { font-size: clamp(30px, 3.6vw, 42px); max-width: 20ch; }
+.vn h2 { font-size: clamp(30px, 3.6vw, 42px); }
+.vn h2 + .facts { margin-top: 26px; }
 .vn .intro { color: var(--muted); max-width: 60ch; margin: 14px 0 0; }
 .facts { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; }
 .facts li { padding: 20px 0; border-top: 1px solid var(--rule); }
