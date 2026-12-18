@@ -3,6 +3,12 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
+  // Links to the old one-page site (#download, #features, #faq) go to the new pages.
+  const moved = { '#download': 'tai-ve', '#features': 'tinh-nang', '#faq': 'hoi-dap' };
+  if (moved[location.hash] && /\/(index\.html)?$/.test(location.pathname)) {
+    location.replace(moved[location.hash] + location.search);
+  }
+
   // Language: ?lang=vi or ?lang=en, else the visitor's saved choice, else the browser's language
   const store = { get(k) { try { return localStorage.getItem(k) } catch { return null } }, set(k, v) { try { localStorage.setItem(k, v) } catch {} } };
   const q = new URLSearchParams(location.search).get('lang');
@@ -18,6 +24,40 @@
   };
   $$('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l, true)));
   setLang(q || store.get('ultrapdf.site.lang') || browser, !!q);
+
+  // Demo: four short scenes over a real screenshot. Plays on its own while in view;
+  // clicking a scene stops the autoplay. With reduced motion each scene shows its end state.
+  const demo = $('.demo');
+  if (demo) {
+    const tabs = $$('.demo-tabs button', demo);
+    const caps = $$('.demo-cap [data-for]', demo);
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const DUR = 7000;
+    let i = 0, timer = 0, auto = !reduce, inView = false;
+    demo.style.setProperty('--dur', DUR + 'ms');
+    const show = n => {
+      i = (n + tabs.length) % tabs.length;
+      const s = tabs[i].dataset.scene;
+      demo.removeAttribute('data-scene');
+      demo.classList.remove('auto');
+      void demo.offsetWidth; // restart the CSS animations
+      demo.dataset.scene = s;
+      demo.classList.toggle('auto', auto);
+      tabs.forEach((t, k) => t.setAttribute('aria-pressed', String(k === i)));
+      caps.forEach(c => { c.hidden = c.dataset.for !== s; });
+      clearTimeout(timer);
+      if (auto && inView) timer = setTimeout(() => show(i + 1), DUR);
+    };
+    tabs.forEach((t, k) => t.addEventListener('click', () => { auto = false; show(k); }));
+    const screen = $('.screen', demo);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([e]) => {
+        if (e.isIntersecting === inView) return;
+        inView = e.isIntersecting;
+        if (inView) show(i); else clearTimeout(timer);
+      }, { threshold: .4 }).observe(screen);
+    } else { inView = true; show(0); }
+  }
 
   // Copy buttons (SHA-256)
   $$('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {

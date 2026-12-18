@@ -6,14 +6,14 @@
 <title>Ultra PDF – Edit PDFs as easily as a document</title>
 <meta name="t-vi" content="Ultra PDF – Sửa PDF dễ như sửa văn bản">
 <meta name="t-en" content="Ultra PDF – Edit PDFs as easily as a document">
-<meta name="description" content="Ultra PDF is a free PDF app for Windows: edit text, comment, fill and sign, sign with a USB token, run Vietnamese OCR and convert to Word and Excel. No account, and your files stay on your PC.">
+<meta name="description" content="Ultra PDF is a free PDF app for Windows: edit text, sign with a USB token, redact, run Vietnamese OCR and convert to Word. No account, and your files stay on your PC.">
 <meta name="author" content="Nguyễn Hữu Văn Lâm">
-<meta name="theme-color" content="#3542a6">
+<meta name="theme-color" content="#dde3ec">
 <link rel="canonical" href="https://www.vanlam.site/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.vanlam.site/">
 <meta property="og:title" content="Ultra PDF – Edit PDFs as easily as a document">
-<meta property="og:description" content="A free PDF app for Windows. No account, and your files stay on your PC.">
+<meta property="og:description" content="Ultra PDF is a free PDF app for Windows: edit text, sign with a USB token, redact, run Vietnamese OCR and convert to Word. No account, and your files stay on your PC.">
 <meta property="og:image" content="https://www.vanlam.site/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -21,157 +21,146 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main"><span class="vi">Bỏ qua phần đầu trang</span><span class="en">Skip to content</span></a>
-
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#main">
-      <img src="assets/icon.png" alt="" width="28" height="28">
-      <span>Ultra PDF</span>
-    </a>
-    <nav aria-label="Menu">
-      <a href="#features"><span class="vi">Tính năng</span><span class="en">Features</span></a>
-      <a href="#download"><span class="vi">Tải về</span><span class="en">Download</span></a>
-      <a href="#faq"><span class="vi">Hỏi đáp</span><span class="en">FAQ</span></a>
-    </nav>
+    <a class="brand" href="./"><img src="assets/icon.png" alt="" width="30" height="30"><span>Ultra PDF</span></a>
+    <nav class="nav" aria-label="Menu"><a href="tinh-nang"><span class="vi">Tính năng</span><span class="en">Features</span></a><a href="tai-ve"><span class="vi">Tải về</span><span class="en">Download</span></a><a href="hoi-dap"><span class="vi">Hỏi đáp</span><span class="en">FAQ</span></a></nav>
     <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
-      <button type="button" data-l="vi" aria-pressed="false">Tiếng Việt</button>
-      <button type="button" data-l="en" aria-pressed="true">English</button>
+      <button type="button" data-l="vi" aria-pressed="false" lang="vi" title="Tiếng Việt">VI</button><button type="button" data-l="en" aria-pressed="true" lang="en" title="English">EN</button>
     </div>
   </div>
 </header>
-
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <h1><span class="vi">Sửa PDF dễ như sửa văn bản.</span><span class="en">Edit PDFs as easily as a document.</span></h1>
-    <p class="lead vi">Ultra PDF là phần mềm PDF miễn phí cho Windows. Sửa chữ, ghi chú, điền và ký, ký số bằng USB token, nhận dạng chữ tiếng Việt, chuyển sang Word và Excel. Không cần tài khoản, tệp không rời khỏi máy bạn.</p>
-    <p class="lead en">Ultra PDF is a free PDF app for Windows. Edit text, comment, fill and sign, sign with a USB token, run Vietnamese OCR and convert to Word and Excel. No account, and your files never leave your PC.</p>
+    <div>
+      <h1><span class="vi">Sửa PDF dễ như sửa văn bản.</span><span class="en">Edit PDFs as easily as a document.</span></h1>
+      <p class="lead"><span class="vi">Ultra PDF là phần mềm PDF cho Windows: sửa chữ, ký số, che thông tin, chuyển sang Word. Không cần tài khoản, tệp không rời khỏi máy bạn.</span><span class="en">Ultra PDF is a PDF app for Windows: edit text, sign, redact and convert to Word. No account, and your files never leave your PC.</span></p>
+    </div>
+    <svg class="seal" viewBox="0 0 160 160" aria-hidden="true">
+      <defs>
+        <path id="ring" d="M22,80 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/>
+        <filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+      </defs>
+      <g filter="url(#ink)">
+        <circle cx="80" cy="80" r="75" fill="none" stroke="currentColor" stroke-width="4"/>
+        <circle cx="80" cy="80" r="47" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <text class="vi"><textPath href="#ring" textLength="356" lengthAdjust="spacing">ULTRA PDF ★ PHẦN MỀM CHO WINDOWS ★</textPath></text>
+        <text class="en"><textPath href="#ring" textLength="356" lengthAdjust="spacing">ULTRA PDF ★ SOFTWARE FOR WINDOWS ★</textPath></text>
+        <path d="M80 56l3.2 9.8h10.3l-8.3 6 3.2 9.8-8.4-6.1-8.4 6.1 3.2-9.8-8.3-6h10.3z" fill="currentColor"/>
+        <text class="big vi" x="80" y="104" text-anchor="middle">MIỄN PHÍ</text>
+        <text class="big en" x="80" y="104" text-anchor="middle">FREE</text>
+      </g>
+    </svg>
     <div class="cta">
-      <a class="btn" href="downloads/UltraPDF-Setup-1.0.0-beta.12.exe"><span class="vi">Tải Ultra PDF cho Windows</span><span class="en">Download Ultra PDF for Windows</span></a>
-      <p class="meta"><span class="vi">Bản 1.0.0-beta.12, 15,8 MB. Windows 10 và 11, 64-bit.</span><span class="en">Version 1.0.0-beta.12, 15.8 MB. Windows 10 and 11, 64-bit.</span></p>
-    </div>
-  </div>
-  <figure class="desk">
-    <picture>
-      <source media="(max-width: 700px)" srcset="assets/app-960.webp">
-      <img src="assets/app-1600.webp" width="1582" height="991"
-           alt="Cửa sổ Ultra PDF đang mở một hợp đồng tiếng Việt / The Ultra PDF window with a Vietnamese contract open">
-    </picture>
-  </figure>
-</section>
-
-<section class="sec" id="features">
-  <div class="wrap">
-    <h2><span class="vi">Làm được gì</span><span class="en">What it does</span></h2>
-    <dl class="jobs">
-      <div><dt><span class="vi">Sửa chữ có sẵn</span><span class="en">Edit existing text</span></dt>
-        <dd><span class="vi">Bấm vào đoạn chữ để sửa. Chữ mới giữ phông gốc và tự xuống dòng trong khung cũ. Thêm chữ, ảnh, che trắng.</span><span class="en">Click a paragraph to edit it. New text keeps the original font and wraps inside the old box. Add text and images, or white out.</span></dd></div>
-      <div><dt><span class="vi">Ghi chú và duyệt</span><span class="en">Comment and review</span></dt>
-        <dd><span class="vi">Tô sáng, gạch chân, ghi chú, mũi tên, con dấu. Trả lời và đánh dấu đã xử lý.</span><span class="en">Highlight, underline, notes, arrows and stamps. Reply and mark comments as done.</span></dd></div>
-      <div><dt><span class="vi">Điền và ký tay</span><span class="en">Fill and sign</span></dt>
-        <dd><span class="vi">Điền form, hoặc đặt chữ, dấu tích, ngày lên tờ không có ô nhập. Vẽ chữ ký một lần, dùng lại nhiều lần.</span><span class="en">Fill in forms, or place text, ticks and dates on pages without fields. Draw your signature once and reuse it.</span></dd></div>
-      <div><dt><span class="vi">Ký số</span><span class="en">Digital signatures</span></dt>
-        <dd><span class="vi">Ký bằng USB token, chứng thư trong Windows hoặc tệp .pfx, có dấu thời gian. Có mẫu chữ ký theo Nghị định 30. Ký thêm không làm hỏng chữ ký trước.</span><span class="en">Sign with a USB token, a Windows certificate or a .pfx file, with a timestamp. Includes a Decree 30 signature template. Adding a signature keeps earlier ones valid.</span></dd></div>
-      <div><dt><span class="vi">Kiểm tra chữ ký</span><span class="en">Check signatures</span></dt>
-        <dd><span class="vi">Mở tệp đã ký là biết chữ ký còn hợp lệ không, và tệp có bị sửa sau khi ký không.</span><span class="en">Open a signed file to see whether each signature is valid and whether the file changed after signing.</span></dd></div>
-      <div><dt><span class="vi">Che thông tin</span><span class="en">Redact</span></dt>
-        <dd><span class="vi">Tìm và che số CCCD, số điện thoại, email, mã số thuế trên mọi trang. Phần bị che được xóa hẳn khi lưu.</span><span class="en">Find and black out ID numbers, phone numbers, emails and tax codes on every page. Redacted content is removed when you save.</span></dd></div>
-      <div><dt><span class="vi">Nhận dạng chữ</span><span class="en">OCR</span></dt>
-        <dd><span class="vi">Biến bản scan thành chữ chọn và chép được, tiếng Việt và tiếng Anh.</span><span class="en">Turn scans into text you can select and copy, in Vietnamese and English.</span></dd></div>
-      <div><dt><span class="vi">Chuyển đổi</span><span class="en">Convert</span></dt>
-        <dd><span class="vi">PDF sang Word, Excel, PowerPoint và ảnh. Word, Excel, PowerPoint và ảnh sang PDF.</span><span class="en">PDF to Word, Excel, PowerPoint and images. Word, Excel, PowerPoint and images to PDF.</span></dd></div>
-      <div><dt><span class="vi">Sắp xếp trang</span><span class="en">Organize pages</span></dt>
-        <dd><span class="vi">Gộp, tách, nén, xoay, kéo thả để sắp trang. So sánh hai bản PDF.</span><span class="en">Merge, split, compress, rotate and drag pages into order. Compare two PDFs.</span></dd></div>
-      <div><dt><span class="vi">Hóa đơn điện tử</span><span class="en">E-invoices</span></dt>
-        <dd><span class="vi">Mở tệp XML hóa đơn điện tử, xem và in như tờ hóa đơn.</span><span class="en">Open Vietnamese e-invoice XML files and view or print them as invoices.</span></dd></div>
-      <div><dt><span class="vi">Tệp có mật khẩu</span><span class="en">Password-protected files</span></dt>
-        <dd><span class="vi">Mở, sửa và lưu mà không phải gỡ mật khẩu. Đặt hoặc gỡ mật khẩu khi cần.</span><span class="en">Open, edit and save without removing the password. Add or remove a password when you need to.</span></dd></div>
-      <div><dt><span class="vi">Chạy trên máy bạn</span><span class="en">Runs on your PC</span></dt>
-        <dd><span class="vi">Không đăng nhập, không gửi tệp lên mạng. Ultra PDF chỉ ra mạng khi kiểm tra bản mới hoặc khi bạn bật dấu thời gian cho chữ ký số.</span><span class="en">No sign-in, no uploads. Ultra PDF only goes online to check for updates, or when you add a timestamp to a signature.</span></dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="sec get" id="download">
-  <div class="wrap">
-    <h2><span class="vi">Tải về</span><span class="en">Download</span></h2>
-    <div class="cols">
-      <div>
-        <a class="btn" href="downloads/UltraPDF-Setup-1.0.0-beta.12.exe"><span class="vi">Tải bộ cài (15,8 MB)</span><span class="en">Download installer (15.8 MB)</span></a>
-        <p class="alt"><a href="downloads/Ultra-PDF.exe"><span class="vi">Hoặc tải bản chạy không cần cài (36,2 MB)</span><span class="en">Or get the portable version (36.2 MB)</span></a></p>
-        <h3><span class="vi">Máy cần có</span><span class="en">You need</span></h3>
-        <ul>
-          <li><span class="vi">Windows 10 hoặc 11, bản 64-bit.</span><span class="en">Windows 10 or 11, 64-bit.</span></li>
-          <li><span class="vi">Microsoft Office, nếu muốn chuyển Word, Excel, PowerPoint sang PDF.</span><span class="en">Microsoft Office, to turn Word, Excel and PowerPoint files into PDF.</span></li>
-          <li><span class="vi">Driver của nhà cung cấp chữ ký số, nếu ký bằng USB token.</span><span class="en">Your certificate provider's driver, to sign with a USB token.</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3><span class="vi">Nếu Windows chặn bộ cài</span><span class="en">If Windows blocks the installer</span></h3>
-        <p><span class="vi">Bộ cài chưa có chữ ký của nhà phát hành nên Windows sẽ hỏi lại. Trong hộp "Windows đã bảo vệ PC của bạn":</span><span class="en">The installer is not yet signed by a publisher, so Windows asks first. In the "Windows protected your PC" box:</span></p>
-        <ol>
-          <li><span class="vi">Bấm <b>Thông tin khác</b> (More info).</span><span class="en">Click <b>More info</b>.</span></li>
-          <li><span class="vi">Bấm <b>Vẫn chạy</b> (Run anyway).</span><span class="en">Click <b>Run anyway</b>.</span></li>
-        </ol>
-        <details class="sum">
-          <summary><span class="vi">Kiểm tra tệp tải về bằng mã SHA-256</span><span class="en">Check the download with SHA-256</span></summary>
-          <p><span class="vi">Bộ cài</span><span class="en">Installer</span></p>
-          <code>284b92b52a4e2587369e5ee5d201c2a19de02d2067a8e3597232301bc3ab18a2</code>
-          <button type="button" class="copy" data-copy="284b92b52a4e2587369e5ee5d201c2a19de02d2067a8e3597232301bc3ab18a2"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
-          <p><span class="vi">Bản không cần cài (Ultra-PDF.exe)</span><span class="en">Portable version (Ultra-PDF.exe)</span></p>
-          <code>091d2a820689a3f15e9375fb4261700b342792a409bf71f14531cd2854f7a1e5</code>
-          <button type="button" class="copy" data-copy="091d2a820689a3f15e9375fb4261700b342792a409bf71f14531cd2854f7a1e5"><span class="vi">Chép mã</span><span class="en">Copy</span></button>
-          <p><span class="vi">So với kết quả của lệnh này trong CMD:</span><span class="en">Compare with the output of this command in CMD:</span></p>
-          <pre>certutil -hashfile UltraPDF-Setup-1.0.0-beta.12.exe SHA256</pre>
-        </details>
-      </div>
+      <a class="btn" href="downloads/UltraPDF-Setup-1.0.0-beta.12.exe"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0-3.5-3.5M10 12l3.5-3.5M4 14v2.5h12V14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="vi">Tải Ultra PDF cho Windows</span><span class="en">Download Ultra PDF for Windows</span></a>
+      <p><span class="vi">Bản 1.0.0-beta.12, 15,8 MB, cho Windows 10 và 11.</span><span class="en">Version 1.0.0-beta.12, 15.8 MB, for Windows 10 and 11.</span></p>
     </div>
   </div>
 </section>
 
-<section class="sec" id="faq">
+<section class="demo-sec" aria-label="Xem Ultra PDF làm việc / See Ultra PDF at work">
+  <div class="wrap demo">
+    <div class="demo-tabs" role="group" aria-label="Demo"><button type="button" data-scene="edit" aria-pressed="true"><span class="vi">Sửa chữ</span><span class="en">Edit text</span><span class="t"></span></button><button type="button" data-scene="sign" aria-pressed="false"><span class="vi">Ký số</span><span class="en">Sign</span><span class="t"></span></button><button type="button" data-scene="redact" aria-pressed="false"><span class="vi">Che thông tin</span><span class="en">Redact</span><span class="t"></span></button><button type="button" data-scene="word" aria-pressed="false"><span class="vi">Sang Word</span><span class="en">To Word</span><span class="t"></span></button></div>
+    <div class="screen">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/demo-960.webp">
+        <img src="assets/demo-1600.webp" width="1582" height="991" alt="Ultra PDF đang mở một hợp đồng dịch vụ bảo trì / Ultra PDF with a maintenance contract open">
+      </picture>
+      <svg class="ov" viewBox="0 0 1582 991" aria-hidden="true">
+        <defs>
+          <mask id="typed"><rect class="grow type" style="--d:2.2s" x="1166" y="604" width="72" height="40" fill="#fff"/></mask>
+          <filter id="lift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#16181f" flood-opacity=".28"/></filter>
+        </defs>
+        <g transform="translate(-9 0)">
+        <g class="s-edit">
+          <g class="gone" style="--d:2.1s"><rect class="pop" style="--d:1.5s" x="1164" y="611" width="72" height="28" fill="rgba(47,111,228,.18)" stroke="#2f6fe4" stroke-width="1.5"/></g>
+          <rect class="pop" style="--d:2.1s" x="1165" y="612" width="69" height="26" fill="#fff"/>
+          <text class="doc" x="1169" y="632" textLength="63" lengthAdjust="spacingAndGlyphs" mask="url(#typed)">36 tháng</text>
+          <rect class="pop blink" style="--d:2.8s" x="1233" y="613" width="2" height="23" fill="#000"/>
+        </g>
+        <g class="s-sign">
+          <g class="gone" style="--d:1.9s"><circle class="pop" style="--d:1.3s" cx="1241" cy="181" r="30" fill="rgba(35,58,158,.16)"/></g>
+          <path class="draw" style="--d:1.8s" d="M1036 852c10-40 26-42 22-6-3 24-18 14 4-14 16-20 22 18 32 10 8-6 8-22 16-10 6 12 12 8 20-6 6-10 18-6 30-14M1030 866c44-10 92-14 142-22" fill="none" stroke="#1d3a9e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="pop" style="--d:2.7s">
+            <text class="ui vi" x="1006" y="893" font-size="14" fill="#c3161c" font-weight="600">Ký bởi: Lê Thu Hà</text><text class="ui en" x="1006" y="893" font-size="14" fill="#c3161c" font-weight="600">Signed by: Lê Thu Hà</text>
+            <text class="ui vi" x="1006" y="911" font-size="14" fill="#c3161c">Ngày ký: 18/12/2026</text><text class="ui en" x="1006" y="911" font-size="14" fill="#c3161c">Date: 18/12/2026</text>
+          </g>
+          <g class="pop" style="--d:3.1s">
+            <rect x="432" y="300" width="956" height="46" fill="#e7f4ea" stroke="#9fcfab"/>
+            <circle cx="458" cy="323" r="11" fill="#1e7f3a"/>
+            <path d="M452.5 323l4 4 7.5-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <text class="ui vi" x="481" y="329" font-size="17" font-weight="600" fill="#14532d">Đã ký. Chữ ký hợp lệ, tệp không bị sửa sau khi ký.</text><text class="ui en" x="481" y="329" font-size="17" font-weight="600" fill="#14532d">Signed. The signature is valid and the file has not changed since.</text>
+          </g>
+        </g>
+        <g class="s-redact">
+          <rect class="grow" style="--d:1.15s" x="544" y="551" width="120" height="25" fill="#000"/>
+          <rect class="grow" style="--d:1.85s" x="745" y="551" width="110" height="25" fill="#000"/>
+          <g class="pop" style="--d:2.8s">
+            <rect x="432" y="300" width="956" height="46" fill="#16181f"/>
+            <text class="ui vi" x="910" y="329" font-size="17" font-weight="600" fill="#fff" text-anchor="middle">Đã che 2 mục: số CCCD, số điện thoại</text><text class="ui en" x="910" y="329" font-size="17" font-weight="600" fill="#fff" text-anchor="middle">2 items redacted: ID number, phone number</text>
+          </g>
+        </g>
+        <g class="s-word">
+          <g class="gone" style="--d:1.8s"><circle class="pop" style="--d:1.3s" cx="38" cy="130" r="30" fill="rgba(35,58,158,.16)"/></g>
+          <g class="pop" style="--d:1.6s" filter="url(#lift)">
+            <rect x="571" y="400" width="440" height="178" rx="10" fill="#fff" stroke="#c3ccda"/>
+            <rect x="599" y="430" width="48" height="48" rx="6" fill="#185abd"/>
+            <text class="ui" x="623" y="463" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">W</text>
+            <text class="ui" x="665" y="450" font-size="18" font-weight="600">Hop-dong-bao-tri.docx</text>
+            <g class="gone" style="--d:3.1s"><text class="ui vi" x="665" y="474" font-size="15" fill="#525969">Đang chuyển sang Word…</text><text class="ui en" x="665" y="474" font-size="15" fill="#525969">Converting to Word…</text></g>
+            <g class="pop" style="--d:3.1s"><text class="ui vi" x="665" y="474" font-size="15" fill="#525969">Đã lưu. Bảng, ảnh và chữ ký giữ nguyên.</text><text class="ui en" x="665" y="474" font-size="15" fill="#525969">Saved, with tables, images and signatures kept.</text></g>
+            <rect x="599" y="504" width="384" height="8" rx="4" fill="#e3e7ee"/>
+            <rect class="grow" style="--d:1.9s; animation-duration:1.2s" x="599" y="504" width="384" height="8" rx="4" fill="#185abd"/>
+            <g class="pop" style="--d:3.1s">
+              <rect x="879" y="526" width="104" height="36" rx="6" fill="#233a9e"/>
+              <text class="ui vi" x="931" y="549" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">Mở tệp</text><text class="ui en" x="931" y="549" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">Open</text>
+            </g>
+          </g>
+        </g>
+        <g class="cursor"><path transform="scale(1.6)" d="M0 0v22l5.5-5.2 3.6 8.4 3.4-1.5-3.6-8.2H16z" fill="#fff" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/></g>
+        </g>
+      </svg>
+    </div>
+    <p class="demo-cap"><span data-for="edit"><span class="vi">Bấm vào chữ trong PDF để sửa. Chữ mới giữ phông và cỡ chữ của bản gốc.</span><span class="en">Click any text in a PDF to change it. New text keeps the original font and size.</span></span><span data-for="sign" hidden><span class="vi">Ký bằng USB token hoặc chứng thư trong Windows. Người nhận mở tệp là thấy chữ ký còn hợp lệ hay không.</span><span class="en">Sign with a USB token or a Windows certificate. Whoever opens the file sees at once whether the signature is valid.</span></span><span data-for="redact" hidden><span class="vi">Tìm số CCCD, số điện thoại, email, mã số thuế và che hẳn. Phần bị che được xóa khỏi tệp khi lưu.</span><span class="en">Find ID numbers, phone numbers, emails and tax codes and black them out. The hidden text is removed from the file when you save.</span></span><span data-for="word" hidden><span class="vi">Chuyển PDF sang Word để sửa tiếp, giữ bảng, ảnh và chữ ký.</span><span class="en">Turn a PDF into a Word file you can keep editing, with tables, images and signatures kept.</span></span></p>
+  </div>
+</section>
+
+<section class="vn">
   <div class="wrap">
-    <h2><span class="vi">Hỏi đáp</span><span class="en">FAQ</span></h2>
-    <details><summary><span class="vi">Có mất phí không?</span><span class="en">Is it free?</span></summary>
-      <p class="vi">Miễn phí cho cá nhân và tổ chức, cài trên bao nhiêu máy cũng được. Không quảng cáo, không cần tài khoản.</p>
-      <p class="en">Yes, for individuals and organizations, on as many PCs as you like. No ads and no account.</p></details>
-    <details><summary><span class="vi">Ký được bằng USB token của nhà cung cấp chữ ký số ở Việt Nam không?</span><span class="en">Can I sign with a Vietnamese provider's USB token?</span></summary>
-      <p class="vi">Được, nếu token đã cài driver và chứng thư hiện trong Windows. Nên ký thử một tệp trước khi dùng cho hồ sơ quan trọng. Muốn có dấu thời gian, nhập địa chỉ máy chủ dấu thời gian do nhà cung cấp đưa.</p>
-      <p class="en">Yes, once the token's driver is installed and the certificate shows up in Windows. Try signing a test file before using it on important documents. For a timestamp, enter the timestamp server address from your provider.</p></details>
-    <details><summary><span class="vi">Có cần mạng không?</span><span class="en">Does it need the Internet?</span></summary>
-      <p class="vi">Không. Mọi việc chạy trên máy. Chỉ lúc cài, nếu máy thiếu thành phần hệ thống, bộ cài sẽ tự tải thêm.</p>
-      <p class="en">No. Everything runs on your PC. Only during setup, if a system component is missing, the installer downloads it.</p></details>
-    <details><summary><span class="vi">Giao diện có tiếng Việt không?</span><span class="en">Is there a Vietnamese interface?</span></summary>
-      <p class="vi">Có. Vào View › Language để chuyển sang tiếng Việt, app sẽ nhớ lựa chọn này.</p>
-      <p class="en">Yes. Switch in View › Language and the app remembers your choice.</p></details>
-    <details><summary><span class="vi">Cập nhật bản mới thế nào?</span><span class="en">How do I update?</span></summary>
-      <p class="vi">Từ bản 1.0.0-beta.11, Ultra PDF tự báo khi có bản mới. Bản cũ hơn thì tải bộ cài ở trên và cài đè.</p>
-      <p class="en">From 1.0.0-beta.11 on, Ultra PDF tells you when a new version is out. For older versions, download the installer above and install over it.</p></details>
+    <div class="sheet">
+      <h2><span class="vi">Làm sẵn cho giấy tờ ở Việt Nam</span><span class="en">Made for Vietnamese paperwork</span></h2>
+      <p class="intro"><span class="vi">Những việc mà phần mềm PDF nước ngoài thường bỏ qua.</span><span class="en">The things most foreign PDF apps leave out.</span></p>
+      <ul class="facts"><li><b><span class="vi">Mẫu chữ ký số theo Nghị định 30</span><span class="en">Decree 30 signature layout</span></b><p><span class="vi">Khung chữ ký có sẵn họ tên, chức vụ, cơ quan và thời gian ký, đúng cách trình bày văn bản hành chính.</span><span class="en">A ready-made signature box with name, title, organization and signing time, laid out the way Vietnamese official documents expect.</span></p></li><li><b><span class="vi">Ký bằng token của nhà cung cấp trong nước</span><span class="en">Sign with Vietnamese USB tokens</span></b><p><span class="vi">Dùng được USB token đã cài driver, có dấu thời gian. Ký thêm người sau không làm hỏng chữ ký người trước.</span><span class="en">Works with any token whose driver is installed, with timestamps. Adding a signature keeps earlier ones valid.</span></p></li><li><b><span class="vi">Che số CCCD, mã số thuế</span><span class="en">Redact ID numbers and tax codes</span></b><p><span class="vi">Tự tìm số CCCD, số điện thoại, email, mã số thuế trên mọi trang trước khi gửi hồ sơ đi.</span><span class="en">Finds ID numbers, phone numbers, emails and tax codes on every page before you send a file out.</span></p></li><li><b><span class="vi">Nhận dạng chữ tiếng Việt</span><span class="en">Vietnamese OCR</span></b><p><span class="vi">Biến bản scan, bản chụp thành chữ chọn và chép được, đủ dấu.</span><span class="en">Turns scans and photos into text you can select and copy, with every accent.</span></p></li><li><b><span class="vi">Mở hóa đơn điện tử XML</span><span class="en">Open e-invoice XML files</span></b><p><span class="vi">Xem và in tệp XML hóa đơn điện tử như một tờ hóa đơn.</span><span class="en">View and print Vietnamese e-invoice XML files as a normal invoice.</span></p></li><li><b><span class="vi">Chép chữ phông TCVN3, VNI</span><span class="en">Copy TCVN3 and VNI text</span></b><p><span class="vi">Tài liệu cũ gõ bằng phông TCVN3 hay VNI được đổi sang Unicode khi chép, không còn lỗi phông.</span><span class="en">Text typed in old TCVN3 or VNI fonts is converted to Unicode when you copy it, so it stays readable.</span></p></li></ul>
+      <p class="more"><a href="tinh-nang"><span class="vi">Xem tất cả tính năng</span><span class="en">See every feature</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2><span class="vi">Miễn phí cho cá nhân và tổ chức, cài bao nhiêu máy cũng được.</span><span class="en">Free for people and organizations, on as many PCs as you like.</span></h2>
+    <a class="btn" href="downloads/UltraPDF-Setup-1.0.0-beta.12.exe"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0-3.5-3.5M10 12l3.5-3.5M4 14v2.5h12V14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="vi">Tải về</span><span class="en">Download</span></a>
   </div>
 </section>
 </main>
-
 <footer>
   <div class="wrap foot">
-    <p><span class="vi">Ultra PDF do Nguyễn Hữu Văn Lâm làm.</span><span class="en">Ultra PDF is made by Nguyễn Hữu Văn Lâm.</span>
-      <a href="mailto:nguyenhuuvanlam17@gmail.com">nguyenhuuvanlam17@gmail.com</a></p>
-    <p><a href="legal.html"><span class="vi">Điều khoản sử dụng</span><span class="en">License agreement</span></a>
-      <span class="copy-r">© 2026</span></p>
+    <p><span class="vi">Ultra PDF do Nguyễn Hữu Văn Lâm làm.</span><span class="en">Ultra PDF is made by Nguyễn Hữu Văn Lâm.</span> <a href="mailto:nguyenhuuvanlam17@gmail.com">nguyenhuuvanlam17@gmail.com</a></p>
+    <p><a href="legal"><span class="vi">Điều khoản sử dụng</span><span class="en">License agreement</span></a> &nbsp; © 2026</p>
   </div>
 </footer>
-
 <dialog id="donate" class="donate" aria-labelledby="donate-t">
   <form method="dialog"><button class="x" aria-label="Đóng / Close">&times;</button></form>
   <a class="qr" href="assets/donate-qr.png" target="_blank" rel="noopener"><img src="assets/donate-qr.png" alt="Mã QR chuyển khoản ủng hộ tác giả / QR code to support the author"></a>
   <h3 id="donate-t"><span class="vi">Mời tác giả một cốc cà phê</span><span class="en">Buy me a coffee</span></h3>
-  <p class="vi">Ultra PDF miễn phí. Nếu thấy có ích, bạn có thể quét mã QR bằng ứng dụng ngân hàng để ủng hộ. Không ủng hộ cũng không sao.</p>
-  <p class="en">Ultra PDF is free. If it helps you, you can scan the QR code with a Vietnamese banking app to support it. No pressure.</p>
+  <p class="vi">Ultra PDF miễn phí. Nếu thấy có ích, bạn có thể quét mã QR bằng ứng dụng ngân hàng để ủng hộ. Không ủng hộ cũng không sao.</p><p class="en">Ultra PDF is free. If it helps you, you can scan the QR code with a Vietnamese banking app to support it. No pressure.</p>
   <a class="btn" id="dl-go" href="downloads/UltraPDF-Setup-1.0.0-beta.12.exe" download><span class="vi">Tiếp tục tải xuống</span><span class="en">Continue download</span></a>
 </dialog>
 <script src="assets/site.js"></script>
