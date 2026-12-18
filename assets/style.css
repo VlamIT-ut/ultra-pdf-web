@@ -89,17 +89,17 @@ html[data-lang="vi"] .en, html[data-lang="en"] .vi { display: none !important; }
   to   { opacity: .92; transform: rotate(-11deg) scale(1); }
 }
 
-/* Screenshot banner: slides cross-fade while the visible one drifts in slowly */
+/* Screenshot banner: one screenshot at a time, sliding sideways */
 .show { padding: 0 0 70px; }
 .reel {
   position: relative; aspect-ratio: 1582 / 991; border-radius: 10px; overflow: hidden; background: #1f1f1f;
   box-shadow: 0 1px 2px rgba(22, 24, 31, .25), 0 24px 60px -24px rgba(22, 24, 31, .45);
+  touch-action: pan-y;
 }
-.slide { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 1s ease; }
-.slide.is-on { opacity: 1; }
-.slide img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transform-origin: var(--o, 50% 50%); }
-.js .slide.is-on img, .js .slide.was img { animation: drift var(--dur, 6s) ease-out both; }
-@keyframes drift { from { transform: scale(1); } to { transform: scale(1.06); } }
+.track { display: flex; height: 100%; will-change: transform; }
+.track.moving { transition: transform .75s cubic-bezier(.65, 0, .35, 1); }
+.slide { flex: 0 0 100%; height: 100%; margin: 0; }
+.slide img { width: 100%; height: 100%; object-fit: cover; object-position: top left; user-select: none; -webkit-user-drag: none; }
 .reel-bar { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px 32px; margin-top: 16px; }
 .reel-cap { margin: 0; font-size: 17px; max-width: 70ch; min-height: 3.2em; }
 .reel-cap span[hidden] { display: none; }

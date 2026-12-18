@@ -25,38 +25,57 @@
   $$('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l, true)));
   setLang(q || store.get('ultrapdf.site.lang') || browser, !!q);
 
-  // Screenshot banner: changes slide every few seconds while it is on screen.
-  // Choosing a slide with the dots stops the autoplay. Reduced motion: no autoplay, no drift.
-  const reel = $('.reel');
-  if (reel) {
-    const slides = $$('.slide', reel);
+  // Screenshot banner: slides sideways every few seconds while it is on screen.
+  // A copy of the first slide sits at the end so the loop keeps moving forward.
+  // Dots and swipes take over from the autoplay. Reduced motion: no autoplay, no sliding.
+  const reel = $('.reel'), track = reel && $('.track', reel);
+  if (track) {
+    const slides = $$('.slide', track), n = slides.length;
     const dots = $$('.dots button');
     const caps = $$('.reel-cap > span');
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const DUR = 6000;
-    let i = 0, timer = 0, auto = !reduce, inView = false;
-    reel.style.setProperty('--dur', (DUR + 1200) + 'ms');
-    const show = n => {
-      const prev = slides[i];
-      i = (n + slides.length) % slides.length;
-      if (prev !== slides[i]) {
-        prev.classList.replace('is-on', 'was');
-        setTimeout(() => prev.classList.remove('was'), 1100);
-        slides[i].classList.remove('was');
-        slides[i].classList.add('is-on');
-      }
-      dots.forEach((d, k) => d.setAttribute('aria-pressed', String(k === i)));
-      caps.forEach((c, k) => { c.hidden = k !== i; });
-      clearTimeout(timer);
-      if (auto && inView) timer = setTimeout(() => show(i + 1), DUR);
+    const DUR = 5500;
+    const copy = slides[0].cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    $('img', copy).alt = '';
+    track.appendChild(copy);
+    let pos = 0, timer = 0, auto = !reduce, inView = false;
+    const place = (p, animate) => {
+      track.classList.toggle('moving', animate && !reduce);
+      track.style.transform = `translateX(${-p * 100}%)`;
+      pos = p;
+      const k = p % n;
+      dots.forEach((d, j) => d.setAttribute('aria-pressed', String(j === k)));
+      caps.forEach((c, j) => { c.hidden = j !== k; });
     };
-    dots.forEach((d, k) => d.addEventListener('click', () => { auto = false; show(k); }));
+    const settle = () => { if (pos === n) place(0, false); };
+    track.addEventListener('transitionend', settle);
+    const schedule = () => {
+      clearTimeout(timer);
+      if (auto && inView) timer = setTimeout(() => go(null), DUR);
+    };
+    const go = p => {
+      settle();
+      if (p === null) p = pos + 1; // next
+      if (p < 0) { place(n, false); void track.offsetWidth; p = n - 1; }
+      place(p, true);
+      if (reduce) settle();
+      schedule();
+    };
+    const stop = () => { auto = false; clearTimeout(timer); };
+    dots.forEach((d, j) => d.addEventListener('click', () => { stop(); go(j); }));
+    let x0 = null;
+    reel.addEventListener('pointerdown', e => { x0 = e.clientX; });
+    reel.addEventListener('pointerup', e => {
+      if (x0 === null) return;
+      const dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) { stop(); go(pos % n + (dx < 0 ? 1 : -1)); }
+    });
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(([e]) => {
         if (e.isIntersecting === inView) return;
         inView = e.isIntersecting;
-        clearTimeout(timer);
-        if (inView && auto) timer = setTimeout(() => show(i + 1), DUR);
+        schedule();
       }, { threshold: .4 }).observe(reel);
     }
   }
