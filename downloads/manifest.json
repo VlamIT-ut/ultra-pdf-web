@@ -1,7 +1,7 @@
 {
-  "file": "UltraPDF-Setup-1.0.0-rc.1.exe",
-  "notes": "Thêm PDF sang Word, Excel, PowerPoint ở trang chủ; tên nút xuất rõ hơn",
-  "sha256": "c64448da6dbc51b59abcee2b7af9f27a2d7be4087018087e3c0d325ed1fd2a2d",
-  "size": 15783203,
-  "version": "1.0.0-rc.1"
+  "file": "UltraPDF-Setup-1.0.0-rc.2.exe",
+  "notes": "Sửa lỗi không cài được bản mới từ trong app; hộp cập nhật gọn hơn",
+  "sha256": "ae3de539282fce5d0cd09563c4df437cccc31cb2a240a55235249c6d08e98dfe",
+  "size": 15782212,
+  "version": "1.0.0-rc.2"
 }
