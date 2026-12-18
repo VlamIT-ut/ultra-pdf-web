@@ -1,7 +1,7 @@
 {
-  "file": "UltraPDF-Setup-1.0.0-beta.11.exe",
-  "notes": "Office sang PDF bằng Microsoft Office, sửa ảnh JPEG2000/JBIG2, vá bảo mật ký số",
-  "sha256": "ebe846b9802d72f52e7b7c20270676d3c138591ecf3554194bca5f958b323d29",
-  "size": 15780943,
-  "version": "1.0.0-beta.11"
+  "file": "UltraPDF-Setup-1.0.0-beta.12.exe",
+  "notes": "Xuất PDF sang Word giữ đúng bảng lồng, chữ gõ thêm và chữ ký số; gọn giao diện",
+  "sha256": "284b92b52a4e2587369e5ee5d201c2a19de02d2067a8e3597232301bc3ab18a2",
+  "size": 15783636,
+  "version": "1.0.0-beta.12"
 }
